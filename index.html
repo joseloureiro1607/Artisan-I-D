@@ -1,0 +1,2351 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no"/>
+<meta name="mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+<meta name="apple-mobile-web-app-title" content="Artisan I&amp;D"/>
+<meta name="theme-color" content="#3d1a00"/>
+<meta name="application-name" content="Artisan I&amp;D"/>
+<title>Artisan I&amp;D · Desenvolvimento de Produto</title>
+<link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjogIkFydGlzYW4gSSZEIiwgInNob3J0X25hbWUiOiAiQXJ0aXNhbiBJJkQiLCAiZGVzY3JpcHRpb24iOiAiRGVzZW52b2x2aW1lbnRvIGRlIHByb2R1dG8iLCAic3RhcnRfdXJsIjogIi4vIiwgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsICJiYWNrZ3JvdW5kX2NvbG9yIjogIiMzZDFhMDAiLCAidGhlbWVfY29sb3IiOiAiIzNkMWEwMCIsICJvcmllbnRhdGlvbiI6ICJwb3J0cmFpdCIsICJpY29ucyI6IFt7InNyYyI6ICJkYXRhOmltYWdlL3N2Zyt4bWw7YmFzZTY0LFBITjJaeUI0Yld4dWN6MGlhSFIwY0RvdkwzZDNkeTUzTXk1dmNtY3ZNakF3TUM5emRtY2lJSGRwWkhSb1BTSXhPVElpSUdobGFXZG9kRDBpTVRreUlpQjJhV1YzUW05NFBTSXdJREFnTVRreUlERTVNaUkrQ2lBZ1BHUmxabk0rQ2lBZ0lDQThiR2x1WldGeVIzSmhaR2xsYm5RZ2FXUTlJbUpuSWlCNE1UMGlNQ1VpSUhreFBTSXdKU0lnZURJOUlqRXdNQ1VpSUhreVBTSXhNREFsSWo0S0lDQWdJQ0FnUEhOMGIzQWdiMlptYzJWMFBTSXdKU0lnYzNSNWJHVTlJbk4wYjNBdFkyOXNiM0k2SXpOa01XRXdNQ0l2UGdvZ0lDQWdJQ0E4YzNSdmNDQnZabVp6WlhROUlqRXdNQ1VpSUhOMGVXeGxQU0p6ZEc5d0xXTnZiRzl5T2lNMllqSmtNREFpTHo0S0lDQWdJRHd2YkdsdVpXRnlSM0poWkdsbGJuUStDaUFnUEM5a1pXWnpQZ29nSUR4eVpXTjBJSGRwWkhSb1BTSXhPVElpSUdobGFXZG9kRDBpTVRreUlpQnllRDBpTkRBaUlHWnBiR3c5SW5WeWJDZ2pZbWNwSWk4K0NpQWdQSFJsZUhRZ2VEMGlPVFlpSUhrOUlqY3lJaUJtYjI1MExYTnBlbVU5SWpZMElpQjBaWGgwTFdGdVkyaHZjajBpYldsa1pHeGxJaUJrYjIxcGJtRnVkQzFpWVhObGJHbHVaVDBpYldsa1pHeGxJajd3bjQyZVBDOTBaWGgwUGdvZ0lEeDBaWGgwSUhnOUlqazJJaUI1UFNJeE1qZ2lJR1p2Ym5RdFptRnRhV3g1UFNKQmNtbGhiQ0JDYkdGamF5eHpZVzV6TFhObGNtbG1JaUJtYjI1MExYZGxhV2RvZEQwaU9UQXdJaUJtYjI1MExYTnBlbVU5SWpReUlpQm1hV3hzUFNJall6UTFZekF3SWlCMFpYaDBMV0Z1WTJodmNqMGliV2xrWkd4bElpQmtiMjFwYm1GdWRDMWlZWE5sYkdsdVpUMGliV2xrWkd4bElqNUJRend2ZEdWNGRENEtJQ0E4ZEdWNGRDQjRQU0k1TmlJZ2VUMGlNVFl6SWlCbWIyNTBMV1poYldsc2VUMGlRWEpwWVd3c2MyRnVjeTF6WlhKcFppSWdabTl1ZEMxM1pXbG5hSFE5SWpZd01DSWdabTl1ZEMxemFYcGxQU0l4TkNJZ1ptbHNiRDBpSTJVNFlUQTJNQ0lnZEdWNGRDMWhibU5vYjNJOUltMXBaR1JzWlNJZ1pHOXRhVzVoYm5RdFltRnpaV3hwYm1VOUltMXBaR1JzWlNJZ2JHVjBkR1Z5TFhOd1lXTnBibWM5SWpNaVBrRlNWRWxUUVU0OEwzUmxlSFErQ2p3dmMzWm5QZz09IiwgInNpemVzIjogIjE5MngxOTIiLCAidHlwZSI6ICJpbWFnZS9zdmcreG1sIn0sIHsic3JjIjogImRhdGE6aW1hZ2Uvc3ZnK3htbDtiYXNlNjQsUEhOMlp5QjRiV3h1Y3owaWFIUjBjRG92TDNkM2R5NTNNeTV2Y21jdk1qQXdNQzl6ZG1jaUlIZHBaSFJvUFNJeE9USWlJR2hsYVdkb2REMGlNVGt5SWlCMmFXVjNRbTk0UFNJd0lEQWdNVGt5SURFNU1pSStDaUFnUEdSbFpuTStDaUFnSUNBOGJHbHVaV0Z5UjNKaFpHbGxiblFnYVdROUltSm5JaUI0TVQwaU1DVWlJSGt4UFNJd0pTSWdlREk5SWpFd01DVWlJSGt5UFNJeE1EQWxJajRLSUNBZ0lDQWdQSE4wYjNBZ2IyWm1jMlYwUFNJd0pTSWdjM1I1YkdVOUluTjBiM0F0WTI5c2IzSTZJek5rTVdFd01DSXZQZ29nSUNBZ0lDQThjM1J2Y0NCdlptWnpaWFE5SWpFd01DVWlJSE4wZVd4bFBTSnpkRzl3TFdOdmJHOXlPaU0yWWpKa01EQWlMejRLSUNBZ0lEd3ZiR2x1WldGeVIzSmhaR2xsYm5RK0NpQWdQQzlrWldaelBnb2dJRHh5WldOMElIZHBaSFJvUFNJeE9USWlJR2hsYVdkb2REMGlNVGt5SWlCeWVEMGlOREFpSUdacGJHdzlJblZ5YkNnalltY3BJaTgrQ2lBZ1BIUmxlSFFnZUQwaU9UWWlJSGs5SWpjeUlpQm1iMjUwTFhOcGVtVTlJalkwSWlCMFpYaDBMV0Z1WTJodmNqMGliV2xrWkd4bElpQmtiMjFwYm1GdWRDMWlZWE5sYkdsdVpUMGliV2xrWkd4bElqN3duNDJlUEM5MFpYaDBQZ29nSUR4MFpYaDBJSGc5SWprMklpQjVQU0l4TWpnaUlHWnZiblF0Wm1GdGFXeDVQU0pCY21saGJDQkNiR0ZqYXl4ellXNXpMWE5sY21sbUlpQm1iMjUwTFhkbGFXZG9kRDBpT1RBd0lpQm1iMjUwTFhOcGVtVTlJalF5SWlCbWFXeHNQU0lqWXpRMVl6QXdJaUIwWlhoMExXRnVZMmh2Y2owaWJXbGtaR3hsSWlCa2IyMXBibUZ1ZEMxaVlYTmxiR2x1WlQwaWJXbGtaR3hsSWo1QlF6d3ZkR1Y0ZEQ0S0lDQThkR1Y0ZENCNFBTSTVOaUlnZVQwaU1UWXpJaUJtYjI1MExXWmhiV2xzZVQwaVFYSnBZV3dzYzJGdWN5MXpaWEpwWmlJZ1ptOXVkQzEzWldsbmFIUTlJall3TUNJZ1ptOXVkQzF6YVhwbFBTSXhOQ0lnWm1sc2JEMGlJMlU0WVRBMk1DSWdkR1Y0ZEMxaGJtTm9iM0k5SW0xcFpHUnNaU0lnWkc5dGFXNWhiblF0WW1GelpXeHBibVU5SW0xcFpHUnNaU0lnYkdWMGRHVnlMWE53WVdOcGJtYzlJak1pUGtGU1ZFbFRRVTQ4TDNSbGVIUStDand2YzNablBnPT0iLCAic2l6ZXMiOiAiNTEyeDUxMiIsICJ0eXBlIjogImltYWdlL3N2Zyt4bWwifV19"/>
+<link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxODAiIGhlaWdodD0iMTgwIiB2aWV3Qm94PSIwIDAgMTgwIDE4MCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj48c3RvcCBvZmZzZXQ9IjAlIiBzdHlsZT0ic3RvcC1jb2xvcjojM2QxYTAwIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdHlsZT0ic3RvcC1jb2xvcjojNmIyZDAwIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjE4MCIgaGVpZ2h0PSIxODAiIHJ4PSIzOCIgZmlsbD0idXJsKCNnKSIvPjx0ZXh0IHg9IjkwIiB5PSI2OCIgZm9udC1zaXplPSI2MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZG9taW5hbnQtYmFzZWxpbmU9Im1pZGRsZSI+8J+NnjwvdGV4dD48dGV4dCB4PSI5MCIgeT0iMTIwIiBmb250LWZhbWlseT0iQXJpYWwgQmxhY2ssc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjkwMCIgZm9udC1zaXplPSI0MCIgZmlsbD0iI2M0NWMwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZG9taW5hbnQtYmFzZWxpbmU9Im1pZGRsZSI+QUM8L3RleHQ+PHRleHQgeD0iOTAiIHk9IjE1NSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI2MDAiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNlOGEwNjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIGxldHRlci1zcGFjaW5nPSIzIj5BUlRJU0FOPC90ZXh0Pjwvc3ZnPg=="/>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTIiIGhlaWdodD0iMTkyIiB2aWV3Qm94PSIwIDAgMTkyIDE5MiI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3R5bGU9InN0b3AtY29sb3I6IzNkMWEwMCIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0eWxlPSJzdG9wLWNvbG9yOiM2YjJkMDAiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHdpZHRoPSIxOTIiIGhlaWdodD0iMTkyIiByeD0iNDAiIGZpbGw9InVybCgjYmcpIi8+CiAgPHRleHQgeD0iOTYiIHk9IjcyIiBmb250LXNpemU9IjY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkb21pbmFudC1iYXNlbGluZT0ibWlkZGxlIj7wn42ePC90ZXh0PgogIDx0ZXh0IHg9Ijk2IiB5PSIxMjgiIGZvbnQtZmFtaWx5PSJBcmlhbCBCbGFjayxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iOTAwIiBmb250LXNpemU9IjQyIiBmaWxsPSIjYzQ1YzAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkb21pbmFudC1iYXNlbGluZT0ibWlkZGxlIj5BQzwvdGV4dD4KICA8dGV4dCB4PSI5NiIgeT0iMTYzIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjYwMCIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2U4YTA2MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZG9taW5hbnQtYmFzZWxpbmU9Im1pZGRsZSIgbGV0dGVyLXNwYWNpbmc9IjMiPkFSVElTQU48L3RleHQ+Cjwvc3ZnPg=="/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+:root{--L:#c45c00;--L2:#e06d00;--Lc:#fff3e8;--Lb:#ffd4a8;--Ls:#ffe8cc;--bg:#f5f0ea;--W:#fff;--tx:#2d1a00;--ts:#7a5c3a;--ci:#e8ddd0;--gr:#15803d;--re:#dc2626;--az:#1d4ed8;--pu:#7c3aed;}
+body{font-family:'DM Sans',sans-serif;background:linear-gradient(135deg,#3d1a00,#6b2d00,#3d1a00);min-height:100vh;display:flex;justify-content:center;align-items:flex-start;}
+.app{background:var(--W);width:100%;max-width:520px;min-height:100vh;}
+@media(min-width:600px){body{padding:20px;}.app{border-radius:24px;box-shadow:0 20px 60px rgba(0,0,0,.3);min-height:unset;}}
+.scr{display:none;}.scr.on{display:block;}
+.hdr{background:linear-gradient(135deg,#3d1a00,#7a3500);padding:14px 16px;color:#fff;display:flex;align-items:center;justify-content:space-between;}
+.ht{font-size:17px;font-weight:800;}.hsu{font-size:10px;opacity:.6;letter-spacing:.06em;text-transform:uppercase;margin-top:1px;}
+.hdr-r{text-align:right;}.hclk{font-size:15px;font-weight:700;color:#ffb366;font-variant-numeric:tabular-nums;}
+.hdt{font-size:10px;opacity:.55;}.hu{font-size:11px;background:rgba(255,255,255,.15);padding:3px 10px;border-radius:20px;margin-top:3px;display:inline-block;}
+.body{padding:14px;}
+.card{background:#fff;border:1.5px solid var(--ci);border-radius:14px;padding:14px;margin-bottom:12px;box-shadow:0 2px 6px rgba(0,0,0,.04);}
+.card-hero{background:linear-gradient(135deg,#3d1a00,#7a3500);border-radius:14px;padding:16px;color:#fff;margin-bottom:12px;}
+.card-hero .hl{font-size:10px;opacity:.6;text-transform:uppercase;letter-spacing:.1em;margin-bottom:4px;}
+.card-hero .hb{font-size:36px;font-weight:800;color:#ffb366;line-height:1;}
+.card-hero .hs2{font-size:12px;opacity:.65;margin-top:4px;}
+.ct{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--ts);margin-bottom:10px;}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;}
+.g4{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:8px;}
+.stat{background:var(--Lc);border:1.5px solid var(--Lb);border-radius:12px;padding:11px 13px;}
+.sl{font-size:10px;color:var(--ts);font-weight:600;text-transform:uppercase;letter-spacing:.06em;}
+.sv{font-size:20px;font-weight:800;color:var(--L);margin:3px 0 1px;}
+.ss{font-size:10px;color:var(--ts);}
+.btn{width:100%;padding:14px;border:none;border-radius:13px;font-family:'DM Sans',sans-serif;font-size:15px;font-weight:700;cursor:pointer;display:flex;align-items:center;gap:10px;transition:all .15s;text-align:left;}
+.btn:active{transform:scale(.97);}
+.bp{background:linear-gradient(135deg,#c45c00,#e06d00);color:#fff;box-shadow:0 4px 12px rgba(196,92,0,.3);}
+.bs{background:var(--Lc);color:var(--L);border:1.5px solid var(--Lb);}
+.bg2{background:#f0fdf4;color:var(--gr);border:1.5px solid #86efac;}
+.br{background:#fef2f2;color:var(--re);border:1.5px solid #fca5a5;}
+.bgh{background:var(--bg);color:var(--ts);border:1.5px solid var(--ci);}
+.bpu{background:#f5f3ff;color:var(--pu);border:1.5px solid #c4b5fd;}
+.bbl{background:#eff6ff;color:var(--az);border:1.5px solid #bfdbfe;}
+.bic{font-size:20px;flex-shrink:0;}.btx{flex:1;}.btx .bt{font-size:15px;font-weight:700;}.btx .bss{font-size:11px;font-weight:400;opacity:.7;margin-top:1px;}
+.barr{margin-left:auto;font-size:18px;opacity:.4;}
+.btn-back{width:100%;padding:13px;background:var(--bg);border:1.5px solid var(--ci);border-radius:12px;font-family:'DM Sans',sans-serif;font-size:14px;font-weight:600;color:var(--ts);cursor:pointer;margin-top:4px;}
+.bsm{padding:9px 13px;font-size:13px;border-radius:10px;}
+.field{display:flex;flex-direction:column;gap:5px;margin-bottom:10px;}
+.field label{font-size:12px;font-weight:700;color:var(--tx);}
+.field input,.field select,.field textarea{padding:12px;border:2px solid var(--ci);border-radius:11px;font-family:'DM Sans',sans-serif;font-size:15px;font-weight:600;color:var(--tx);background:#fff;outline:none;width:100%;}
+.field input:focus,.field select:focus{border-color:var(--L);}
+.field input:disabled,.field select:disabled{background:var(--bg);color:var(--ts);cursor:not-allowed;}
+.al{border-radius:11px;padding:12px 14px;font-size:13px;line-height:1.65;display:flex;gap:10px;align-items:flex-start;margin-bottom:10px;}
+.alw{background:#fff7ed;border:1.5px solid #fed7aa;color:#92400e;}
+.alok{background:#f0fdf4;border:1.5px solid #86efac;color:#14532d;}
+.ali{background:var(--Lc);border:1.5px solid var(--Lb);color:#7a3500;}
+.alr{background:#fef2f2;border:1.5px solid #fca5a5;color:#7f1d1d;}
+.aic{font-size:18px;flex-shrink:0;}
+.bdg{display:inline-block;padding:3px 9px;border-radius:20px;font-size:10px;font-weight:700;}
+.dok{background:#dcfce7;color:#15803d;}.dw{background:var(--Ls);color:var(--L);border:1px solid var(--Lb);}.drr{background:#fee2e2;color:var(--re);}.dbl{background:#dbeafe;color:var(--az);}.dpu{background:#f5f3ff;color:var(--pu);}
+.tog{display:flex;background:var(--bg);border-radius:10px;padding:3px;gap:3px;margin-bottom:12px;}
+.tgb{flex:1;padding:9px 4px;border:none;border-radius:8px;font-family:'DM Sans',sans-serif;font-size:12px;font-weight:700;cursor:pointer;background:transparent;color:var(--ts);}
+.tgb.on{background:#fff;color:var(--L);box-shadow:0 2px 6px rgba(0,0,0,.1);}
+.tbl{width:100%;border-collapse:collapse;font-size:12px;}
+.tbl th{background:#f9f0e6;padding:8px;text-align:left;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--ts);}
+.tbl td{padding:8px;border-top:1px solid var(--ci);vertical-align:middle;}
+.pbar{background:var(--bg);border-radius:8px;height:9px;overflow:hidden;margin:5px 0;}
+.pfill{height:100%;border-radius:8px;background:linear-gradient(90deg,#c45c00,#e06d00);transition:width .4s;}
+.tmr{font-size:32px;font-weight:800;color:var(--L);letter-spacing:.04em;font-variant-numeric:tabular-nums;}
+/* Phase button */
+.phase-btn{width:100%;padding:18px 16px;border:none;border-radius:14px;font-family:'DM Sans',sans-serif;font-size:17px;font-weight:800;cursor:pointer;transition:all .15s;margin-bottom:8px;}
+.phase-btn:active{transform:scale(.97);}
+.phase-btn-start{background:linear-gradient(135deg,#15803d,#16a34a);color:#fff;box-shadow:0 4px 14px rgba(21,128,61,.35);}
+.phase-btn-end{background:linear-gradient(135deg,#c45c00,#e06d00);color:#fff;box-shadow:0 4px 14px rgba(196,92,0,.35);}
+.phase-btn-disabled{background:var(--bg);color:var(--ci);cursor:not-allowed;}
+/* PIN */
+.pin-dots{display:flex;gap:12px;justify-content:center;margin:20px 0;}
+.pin-dot{width:16px;height:16px;border-radius:50%;background:#e5e7eb;}
+.pin-dot.on{background:#3d1a00;}
+.pin-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:240px;margin:0 auto;}
+.pin-btn{padding:18px;font-size:22px;font-weight:700;background:#f9f0e6;border:1.5px solid var(--Lb);border-radius:13px;cursor:pointer;font-family:'DM Sans',sans-serif;color:var(--tx);}
+.pin-btn:active{background:var(--Ls);}
+.ubtn{width:100%;padding:14px 16px;background:#fff;border:1.5px solid var(--ci);border-radius:13px;font-family:'DM Sans',sans-serif;font-size:15px;font-weight:700;cursor:pointer;display:flex;align-items:center;gap:12px;margin-bottom:8px;}
+.ubtn:active{background:var(--Lc);}
+.uav{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;}
+.sechdr{background:linear-gradient(135deg,#3d1a00,#7a3500);border-radius:13px;padding:13px 15px;color:#fff;margin-bottom:12px;}
+.sechdr .shl{font-size:10px;opacity:.6;text-transform:uppercase;letter-spacing:.1em;margin-bottom:3px;}
+.sechdr .sht{font-size:17px;font-weight:800;}
+.res-box{background:var(--Lc);border:1.5px solid var(--Lb);border-radius:11px;padding:14px;margin-bottom:10px;}
+.big-n{font-size:36px;font-weight:800;color:var(--L);line-height:1;}
+.sep{border:none;border-top:1px solid var(--ci);margin:12px 0;}
+.perm-row{display:flex;align-items:center;padding:10px 0;border-bottom:1px solid var(--ci);gap:8px;}
+.perm-lbl{flex:1;font-size:13px;font-weight:600;}
+.pcb{display:flex;align-items:center;gap:4px;font-size:11px;color:var(--ts);}
+.pcb input{width:16px;height:16px;accent-color:var(--L);}
+/* Resource bar */
+.res-row{display:flex;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid var(--ci);}
+.res-name{font-size:12px;font-weight:700;width:100px;flex-shrink:0;}
+.res-free{font-size:20px;font-weight:800;color:var(--gr);width:40px;text-align:center;}
+.res-used{font-size:10px;color:var(--ts);flex:1;}
+/* MP card */
+.mp-card{background:var(--Lc);border:1.5px solid var(--Lb);border-radius:11px;padding:12px;margin-bottom:8px;}
+/* Notification dot */
+.notif{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--re);margin-left:4px;vertical-align:middle;}
+::-webkit-scrollbar{width:3px;height:3px}
+::-webkit-scrollbar-thumb{background:var(--ci);border-radius:2px}
+
+/* ═══ PIN MODAL I&D ═══ */
+#id-pin-modal{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.55);z-index:9999;display:none;align-items:center;justify-content:center;}
+#id-pin-modal.open{display:flex;}
+.id-pin-box{background:#fff;border-radius:20px;padding:24px 20px;width:90%;max-width:340px;box-shadow:0 20px 60px rgba(0,0,0,.3);}
+.id-pin-box .ipt{font-size:16px;font-weight:800;color:var(--tx);text-align:center;margin-bottom:4px;}
+.id-pin-box .ips{font-size:12px;color:var(--ts);text-align:center;margin-bottom:16px;}
+
+
+@media print{.hdr,.btn,.btn-back,.nav,#sync-badge{display:none!important;}.scr.on{display:block!important;}.app{box-shadow:none!important;}body{background:white!important;}}
+</style>
+</head>
+<body>
+<div class="app">
+
+<!-- LOGIN -->
+<div class="scr on" id="s-login">
+  <div style="background:linear-gradient(135deg,#3d1a00,#7a3500);padding:40px 20px 28px;text-align:center;color:#fff;">
+    <div style="font-size:48px;margin-bottom:8px;">🔬</div>
+    <div style="font-size:22px;font-weight:800;">Artisan I&amp;D</div>
+    <div style="font-size:11px;opacity:.6;letter-spacing:.1em;text-transform:uppercase;margin-top:4px;">Desenvolvimento de Produto</div>
+  </div>
+  <div class="body">
+    <div id="login-list"><div class="ct" style="margin-bottom:14px;">Selecciona o utilizador</div><div id="login-users"></div>
+    </div>
+    <div id="login-pin" style="display:none;">
+      <div style="text-align:center;margin-bottom:16px;"><div id="pin-un" style="font-size:18px;font-weight:800;color:var(--tx);"></div><div style="font-size:12px;color:var(--ts);margin-top:2px;">Introduz o PIN</div></div>
+      <div class="pin-dots"><div class="pin-dot" id="pd1"></div><div class="pin-dot" id="pd2"></div><div class="pin-dot" id="pd3"></div><div class="pin-dot" id="pd4"></div></div>
+      <div id="pin-err" style="text-align:center;color:var(--re);font-size:13px;min-height:18px;margin-bottom:10px;"></div>
+      <div class="pin-grid">
+        <button class="pin-btn" onclick="pinD(1)">1</button><button class="pin-btn" onclick="pinD(2)">2</button><button class="pin-btn" onclick="pinD(3)">3</button>
+        <button class="pin-btn" onclick="pinD(4)">4</button><button class="pin-btn" onclick="pinD(5)">5</button><button class="pin-btn" onclick="pinD(6)">6</button>
+        <button class="pin-btn" onclick="pinD(7)">7</button><button class="pin-btn" onclick="pinD(8)">8</button><button class="pin-btn" onclick="pinD(9)">9</button>
+        <button class="pin-btn bgh" onclick="pinBack()">←</button><button class="pin-btn" onclick="pinD(0)">0</button><button class="pin-btn br" onclick="pinCancel()">✕</button>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- I&D PROJETOS (lista) -->
+<div class="scr" id="s-id-proj">
+  <div class="hdr"><div><div class="ht">🔬 I&D — Projetos</div><div class="hsu">Investigação & Desenvolvimento</div></div><div class="hdr-r" style="display:flex;align-items:center;gap:8px;"><div class="hclk" id="clk-id-proj">--:--</div></div></div>
+  <div class="body">
+    <div class="tog">
+      <button class="tgb on" id="tab-emcurso" onclick="idTab('emcurso')">Em Curso</button>
+      <button class="tgb" id="tab-fechados" onclick="idTab('fechados')">Fechados</button>
+    </div>
+    <button class="btn bpu" onclick="idNovoProj()" style="margin-bottom:8px;" id="btn-novo-proj">
+      <span class="bic">+</span><span class="btx"><div class="bt">Novo Projeto</div><div class="bss">Criar projeto I&D</div></span>
+    </button>
+    <button class="btn bbl" onclick="idAbrirBaseIngredientes()" style="margin-bottom:12px;">
+      <span class="bic">📦</span><span class="btx"><div class="bt">Ingredientes</div><div class="bss">Base global de ingredientes</div></span>
+    </button>
+    <div id="id-proj-list"></div>
+    <button class="btn bgh" onclick="goTo('s-export')" style="margin-top:12px;">
+      <span class="bic">📤</span><span class="btx"><div class="bt">Exportar &amp; Importar</div><div class="bss">Projetos · ingredientes · Excel</div></span>
+    </button>
+    <button class="btn-back" onclick="idVoltar()">🚪 Sair</button>
+  </div>
+</div>
+
+<!-- I&D DETALHE PROJETO -->
+<div class="scr" id="s-id-proj-det">
+  <div class="hdr"><div><div class="ht" id="idpd-title">Projeto —</div><div class="hsu" id="idpd-sub">—</div></div></div>
+  <div class="body" id="idpd-body"></div>
+</div>
+
+<!-- I&D RECEITAS PILOTO -->
+<div class="scr" id="s-id-piloto">
+  <div class="hdr"><div><div class="ht" id="idpiloto-title">🧪 Receitas Piloto</div><div class="hsu" id="idpiloto-sub">—</div></div></div>
+  <div class="body" id="idpiloto-body"></div>
+</div>
+
+<!-- I&D RECEITAS INDUSTRIAIS -->
+<div class="scr" id="s-id-industrial">
+  <div class="hdr"><div><div class="ht" id="idindustrial-title">🏭 Receitas Industriais</div><div class="hsu" id="idindustrial-sub">—</div></div></div>
+  <div class="body" id="idindustrial-body"></div>
+</div>
+
+<!-- I&D NOVA RECEITA (modal-screen) -->
+<div class="scr" id="s-id-receita">
+  <div class="hdr"><div><div class="ht" id="idr-title">Nova Receita</div></div></div>
+  <div class="body" id="idr-body"></div>
+</div>
+
+<!-- BASE DE INGREDIENTES -->
+<div class="scr" id="s-id-ingredientes">
+  <div class="hdr"><div><div class="ht">📦 Base de Ingredientes</div><div class="hsu">Unidade — fichas técnicas</div></div></div>
+  <div class="body" id="id-ing-body"></div>
+</div>
+
+
+<!-- PIN MODAL I&D -->
+<div id="id-pin-modal">
+  <div class="id-pin-box">
+    <div class="ipt">🔐 Confirmar Identidade</div>
+    <div class="ips" id="id-pin-modal-msg">Introduz o PIN do Admin para editar</div>
+    <div class="pin-dots" style="justify-content:center;margin:12px 0;">
+      <div class="pin-dot" id="ipd1"></div><div class="pin-dot" id="ipd2"></div>
+      <div class="pin-dot" id="ipd3"></div><div class="pin-dot" id="ipd4"></div>
+    </div>
+    <div id="id-pin-err" style="text-align:center;color:var(--re);font-size:13px;min-height:18px;margin-bottom:8px;"></div>
+    <div class="pin-grid" style="max-width:220px;margin:0 auto;">
+      <button class="pin-btn" onclick="idPinD(1)">1</button><button class="pin-btn" onclick="idPinD(2)">2</button><button class="pin-btn" onclick="idPinD(3)">3</button>
+      <button class="pin-btn" onclick="idPinD(4)">4</button><button class="pin-btn" onclick="idPinD(5)">5</button><button class="pin-btn" onclick="idPinD(6)">6</button>
+      <button class="pin-btn" onclick="idPinD(7)">7</button><button class="pin-btn" onclick="idPinD(8)">8</button><button class="pin-btn" onclick="idPinD(9)">9</button>
+      <button class="pin-btn bgh" onclick="idPinBack()">←</button><button class="pin-btn" onclick="idPinD(0)">0</button><button class="pin-btn br" onclick="idPinCancel()">✕</button>
+    </div>
+  </div>
+</div>
+
+</div><!-- /app -->
+<script>
+// ═══════════════════════════════════════════
+// CONSTANTS & AREAS
+// ═══════════════════════════════════════════
+var AREAS=[
+  {id:'prod',       lbl:'🥣 Produção ao Vivo'},
+  {id:'plan-ver',   lbl:'📋 Planeamento — Ver'},
+  {id:'plan-lotes', lbl:'📋 Planeamento — Editar Nº Massas'},
+  {id:'far-ver',    lbl:'🌾 Farinhas — Ver'},
+  {id:'far-edit',   lbl:'🌾 Farinhas — Editar'},
+  {id:'eq-ver',     lbl:'🏭 Equipamentos — Ver'},
+  {id:'eq-edit',    lbl:'🏭 Equipamentos — Editar'},
+  {id:'amb-ver',    lbl:'🌡️ Ambiente — Ver'},
+  {id:'amb-edit',   lbl:'🌡️ Ambiente — Editar'},
+  {id:'mp',         lbl:'📦 Matéria Prima'},
+  {id:'rec-ver',    lbl:'📋 Receitas — Ver'},
+  {id:'rec-edit',   lbl:'📋 Receitas — Editar'},
+  {id:'relatorios', lbl:'📊 Relatórios'},
+  {id:'formulas',   lbl:'⚗️ Fórmulas (oculto)'},
+  {id:'id',         lbl:'🔬 I&D — Acesso'},
+  {id:'admin',      lbl:'👑 Administração'},
+];
+
+var PHASE_DEF = {
+  amassadura: {lbl:'Amassadura', icon:'🥣', col:'#4ecdc4', dur:'kneadMin',
+    startBtn:'▶️ Início Amassadura', endBtn:'⏹️ Fim Amassadura → Bulk',
+    nextPhase:'bulk', freesOnStart:[], freesOnEnd:['tina']},
+  bulk:       {lbl:'Bulk 🌡',   icon:'📦', col:'#c45c00', dur:'bulkMin',
+    startBtn:null, endBtn:null, autoStart:true,
+    nextPhase:'tender', freesOnStart:[], freesOnEnd:[]},
+  tender:     {lbl:'Tender',   icon:'🤲', col:'#7c3aed', dur:'tenderMin',
+    startBtn:'▶️ Início Tender (divide massa)', endBtn:'⏹️ Fim Tender → Baneton',
+    nextPhase:'ferFinal', freesOnStart:['contentor'], freesOnEnd:[]},
+  ferFinal:   {lbl:'Baneton 🍞',icon:'🍞', col:'#7a3500', dur:'ferFinalMin',
+    startBtn:null, endBtn:null, autoStart:true,
+    nextPhase:'forno', freesOnStart:[], freesOnEnd:[]},
+  forno:      {lbl:'Forno 🔥', icon:'🔥', col:'#d97706', dur:'fornoMin',
+    startBtn:'▶️ Início Forno', endBtn:'⏹️ Fim Forno → Concluído',
+    nextPhase:'concluido', freesOnStart:['baneton'], freesOnEnd:['forno']},
+  concluido:  {lbl:'✅ Concluído',icon:'✅', col:'#15803d', dur:null,
+    startBtn:null, endBtn:null, nextPhase:null, freesOnStart:[], freesOnEnd:[]},
+};
+
+// ═══════════════════════════════════════════
+// STATE
+// ═══════════════════════════════════════════
+var ROLE_AREAS={
+  admin:['prod','plan-ver','plan-lotes','far-ver','far-edit','eq-ver','eq-edit','amb-ver','amb-edit','mp','rec-ver','rec-edit','relatorios','formulas','id','admin'],
+  supervisor:['prod','plan-ver','plan-lotes','far-ver','far-edit','eq-ver','eq-edit','amb-ver','amb-edit','mp','rec-ver','rec-edit','relatorios','id'],
+  operador:['prod','plan-ver','far-ver','eq-ver','amb-ver','rec-ver']
+};
+var DEF_USERS=[
+  {id:'u1',nome:'Admin',pin:'1234',icon:'👑',cor:'#c45c00',role:'admin',
+   areas:ROLE_AREAS.admin.slice()},
+  {id:'u2',nome:'Supervisor',pin:'2222',icon:'👨‍🍳',cor:'#7a3500',role:'supervisor',
+   areas:ROLE_AREAS.supervisor.slice()},
+  {id:'u3',nome:'Operador',pin:'3333',icon:'🏭',cor:'#5a4a00',role:'operador',
+   areas:ROLE_AREAS.operador.slice()},
+];
+var USERS  = ls('ac_u')  || DEF_USERS;
+var EQ     = ls('ac_eq') || {nAm:2,kgAm:57,nTi:6,nCo:12,kgCo:150,nBn:1600,nFo:4,foMin:20,wMin:6,wMax:40};
+var AMB    = ls('ac_am') || {sala:22,hsal:65,far:20,ddt:24,atr:25,bulkT:28,bulkH:80,banT:22,banH:75};
+var REC    = ls('ac_rc') || {
+  farinhas:[{nome:'Trigo 65 Lote A',kg:40,W:200,P:96,L:120,lote:''}],
+  kg65:40, kg80:17,
+  agua:45.6,mv:2280,gluten:570,ferm:456,mel:456,sal:1482,WAlvo:210,PLAlvo:0.55,
+  bulkMin:180, tenderMin:20, ferFinalMin:90, fornoMin:20,
+  kLento:4, kRapido:12
+};
+var PLAN   = ls('ac_pl') || {mode:'fr',dt:ldt(new Date()),lotes:20,bulkMin:180,tenderMin:20,ferFinalMin:90,fornoMin:20};
+var PRODS  = ls('ac_pr') || []; // production batches
+var MP_INS = ls('ac_mp') || []; // MP entries
+var ID_PROJ = ls('ac_id_proj') || []; // I&D projects
+var CUR    = null;
+var _pinBuf='',_pinUID='',_editUID=null;
+var _tids=[],_ckid=null;
+var _currentLoteId=null;
+var _todaySeq = ls('ac_seq_'+julianDay()) || 0;
+
+// ═══════════════════════════════════════════
+// UTILS
+// ═══════════════════════════════════════════
+function ls(k){try{var v=localStorage.getItem(k);return v?JSON.parse(v):null;}catch(e){return null;}}
+function sv(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}if(k!=='ac_sheets_url'&&_sheetsUrl)_scheduleSync();}
+
+// ── GOOGLE SHEETS SYNC ──────────────────────────────────────
+var _sheetsUrl='';
+var _syncTimer=null;
+var _syncing=false;
+// Esta APP só envia as suas próprias chaves. Antes de gravar lê o Sheets e junta,
+// para não apagar os dados da outra APP que usa a mesma folha.
+var _AC_KEYS=['ac_id_proj','ac_ing_base'];
+function _allData(){
+  var d={};
+  _AC_KEYS.forEach(function(k){var raw=localStorage.getItem(k);if(raw)try{d[k]=JSON.parse(raw);}catch(e){}});
+  return d;
+}
+function _syncStatus(icon,txt){
+  var si=document.getElementById('sync-icon');var st=document.getElementById('sync-txt');
+  if(si)si.textContent=icon;if(st&&txt!==undefined)st.textContent=txt;
+}
+function _scheduleSync(){
+  if(_syncTimer)clearTimeout(_syncTimer);
+  _syncTimer=setTimeout(_pushToSheets,2500);
+}
+function _pushToSheets(){
+  if(!_sheetsUrl)return;
+  if(_syncing){_scheduleSync();return;}
+  _syncing=true;_syncStatus('⏳','a guardar...');
+  fetch(_sheetsUrl+'?action=load')
+  .then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();})
+  .then(function(res){
+    if(!res||!res.ok)throw new Error((res&&res.error)||'leitura falhou');
+    var data=res.data||{};
+    var mine=_allData();
+    Object.keys(mine).forEach(function(k){data[k]=mine[k];});
+    return fetch(_sheetsUrl,{method:'POST',mode:'no-cors',body:JSON.stringify({action:'save',data:data})});
+  })
+  .then(function(){_syncing=false;_syncStatus('☁️','guardado');})
+  .catch(function(){_syncing=false;_syncStatus('❌','sem ligação');});
+}
+function _pullFromSheets(cb){
+  if(!_sheetsUrl){if(cb)cb(false,'URL não configurado');return;}
+  _syncStatus('⏳','a carregar...');
+  // GET works fine with Apps Script
+  fetch(_sheetsUrl+'?action=load')
+  .then(function(r){
+    if(!r.ok)throw new Error('HTTP '+r.status);
+    return r.json();
+  })
+  .then(function(res){
+    if(res.ok&&res.data){
+      Object.keys(res.data).forEach(function(k){try{localStorage.setItem(k,JSON.stringify(res.data[k]));}catch(e){}});
+      _syncStatus('☁️','sincronizado');if(cb)cb(true);
+    }else{_syncStatus('❌','erro: '+(res.error||'sem dados'));if(cb)cb(false,res.error||'erro');}
+  })
+  .catch(function(e){_syncStatus('❌','erro');if(cb)cb(false,''+e);});
+}
+// ────────────────────────────────────────────────────────────
+function el(id){return document.getElementById(id);}
+function addH(d,h){return new Date(d.getTime()+h*3600000);}
+function addM(d,m){return new Date(d.getTime()+m*60000);}
+function ft(d){return d.toLocaleTimeString('pt-PT',{hour:'2-digit',minute:'2-digit'});}
+function fts(d){return d.toLocaleTimeString('pt-PT',{hour:'2-digit',minute:'2-digit',second:'2-digit'});}
+function fd(d){return d.toLocaleDateString('pt-PT',{weekday:'short',day:'2-digit',month:'short'});}
+function ff(d){return fd(d)+' '+ft(d);}
+function fh(m){if(m<60)return m+'min';var h=Math.floor(m/60),mm=m%60;return mm>0?(h+'h'+mm+'min'):(h+'h');}
+function pad(n){return String(n).padStart(2,'0');}
+function clamp(v,a,b){return Math.min(Math.max(v,a),b);}
+function ldt(d){var p=function(n){return String(n).padStart(2,'0');};return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())+'T'+p(d.getHours())+':'+p(d.getMinutes());}
+function isAdmin(){return CUR&&(CUR.role==='admin'||CUR.id==='u1'||(CUR.areas&&CUR.areas.indexOf('admin')>=0));}
+function isSupervisor(){return CUR&&(CUR.role==='admin'||CUR.role==='supervisor'||isAdmin());}
+function canEdit(){return isSupervisor();}
+function isOperador(){return CUR&&CUR.role==='operador'&&!isAdmin()&&!isSupervisor();}
+// ── AUDIT ──────────────────────────────────────────────────
+var AUDIT=ls('ac_audit')||[];
+function logAudit(secao,acao,detalhe){
+  if(!CUR)return;
+  AUDIT.unshift({ts:Date.now(),user:CUR.nome,role:CUR.role||'?',secao:secao,acao:acao,detalhe:detalhe||''});
+  if(AUDIT.length>500)AUDIT=AUDIT.slice(0,500);
+  sv('ac_audit',AUDIT);
+}
+function has(a){
+  if(!CUR)return false;
+  // Admin always has access to everything
+  if(CUR.areas.indexOf('admin')>=0)return true;
+  if(CUR.id==='u1')return true; // fallback for legacy admin
+  return CUR.areas.indexOf(a)>=0;
+}
+function hasEdit(a){
+  // Admin can always edit
+  if(isAdmin())return true;
+  return has(a+'-edit')||has(a);
+}
+function num(v,d){var n=parseFloat(v);return isNaN(n)?d:n;}
+function julianDay(){var now=new Date(),start=new Date(now.getFullYear(),0,0);return Math.floor((now-start)/86400000);}
+function loteProd(){
+  _todaySeq=(_todaySeq||0)+1;
+  sv('ac_seq_'+julianDay(),_todaySeq);
+  return String(julianDay()).padStart(3,'0')+'-'+String(_todaySeq).padStart(3,'0');
+}
+function durMin(ts1,ts2){if(!ts1||!ts2)return null;return Math.round((ts2-ts1)/60000);}
+
+// ═══════════════════════════════════════════
+// NAVIGATION
+// ═══════════════════════════════════════════
+function goTo(id){
+  if(id==='s-home')id=CUR?'s-id-proj':'s-login';
+  document.querySelectorAll('.scr').forEach(function(s){s.classList.remove('on');});
+  var s=el(id);if(s)s.classList.add('on');window.scrollTo(0,0);
+  stopTick();
+  if(id==='s-export') renderExport();
+  else if(id==='s-id-proj'){if(!CUR){goTo('s-login');return;}renderIDProj();}
+}
+function refresh(){
+  var cur=document.querySelector('.scr.on');
+  if(cur){var id=cur.id;goTo(id);}
+}
+
+// ═══════════════════════════════════════════
+// LOGIN
+// ═══════════════════════════════════════════
+function _temAcessoID(u){return u.role==='admin'||u.role==='supervisor'||(u.areas&&u.areas.indexOf('id')>=0);}
+function renderLoginUsers(){
+  var h='';
+  USERS.filter(_temAcessoID).forEach(function(u){
+    h+='<button class="ubtn" onclick="selUser(\''+u.id+'\')">';
+    h+='<div class="uav" style="background:'+u.cor+'">'+u.icon+'</div>';
+    h+='<div style="flex:1">'+u.nome+'</div><div style="color:var(--ts);font-size:18px;">›</div></button>';
+  });
+  el('login-users').innerHTML=h;
+}
+function selUser(id){_pinUID=id;_pinBuf='';var u=USERS.find(function(x){return x.id===id;});el('pin-un').textContent=u?(u.icon+' '+u.nome):'';el('pin-err').textContent='';updDots();el('login-list').style.display='none';el('login-pin').style.display='block';}
+function pinD(d){if(_pinBuf.length>=4)return;_pinBuf+=String(d);updDots();if(_pinBuf.length===4)setTimeout(chkPin,250);}
+function pinBack(){_pinBuf=_pinBuf.slice(0,-1);updDots();el('pin-err').textContent='';}
+function pinCancel(){_pinBuf='';_pinUID='';updDots();el('login-list').style.display='block';el('login-pin').style.display='none';}
+function updDots(){for(var i=1;i<=4;i++){var d=el('pd'+i);if(d)d.classList.toggle('on',i<=_pinBuf.length);}}
+function chkPin(){var u=USERS.find(function(x){return x.id===_pinUID;});if(u&&_pinBuf===String(u.pin)){CUR=u;_pinBuf='';el('login-list').style.display='block';el('login-pin').style.display='none';var dest='s-id-proj';var m=el('login-id-msg');if(m)m.style.display='none';goTo(dest);startClock();}else{el('pin-err').textContent='PIN incorrecto.';_pinBuf='';updDots();if(navigator.vibrate)navigator.vibrate(200);}}
+function logout(){CUR=null;stopTick();renderLoginUsers();goTo('s-login');}
+
+// ═══════════════════════════════════════════
+// ═══════════════════════════════════════════
+// I&D MODULE
+// ═══════════════════════════════════════════
+var _idTab='emcurso';
+var _idCurProjId=null;
+var _idCurRecId=null;
+var _idNewRecBase=null; // {copy:'anterior'|'ingredientes'|'processo'|'tudo'|'nova', recBase: {...}}
+var _idRecMode='piloto'; // 'piloto' | 'industrial'
+var _idIndTab='emcurso'; // 'emcurso' | 'fechados' para industriais
+var ID_ING_BASE=[]; // base global de ingredientes
+
+var _loginDest='s-id-proj';
+function idVoltar(){logout();}
+
+// ═══════════════════════════════════════════
+// I&D PIN MODAL
+// ═══════════════════════════════════════════
+var _idPinBuf='',_idPinCallback=null;
+function idPinRequest(msg, callback){
+  if(isAdmin()){callback();return;}
+  _idPinBuf='';_idPinCallback=callback;
+  idUpdPinDots();
+  el('id-pin-err').textContent='';
+  if(msg)el('id-pin-modal-msg').textContent=msg;
+  el('id-pin-modal').classList.add('open');
+}
+function idPinD(d){
+  if(_idPinBuf.length>=4)return;
+  _idPinBuf+=String(d);
+  idUpdPinDots();
+  if(_idPinBuf.length===4)setTimeout(idPinCheck,250);
+}
+function idPinBack(){_idPinBuf=_idPinBuf.slice(0,-1);idUpdPinDots();el('id-pin-err').textContent='';}
+function idPinCancel(){_idPinBuf='';_idPinCallback=null;idUpdPinDots();el('id-pin-modal').classList.remove('open');}
+function idUpdPinDots(){for(var i=1;i<=4;i++){var d=el('ipd'+i);if(d)d.classList.toggle('on',i<=_idPinBuf.length);}}
+function idPinCheck(){
+  var adminUser=USERS.find(function(u){return u.areas.indexOf('admin')>=0;});
+  var adminPin=adminUser?String(adminUser.pin):'1234';
+  if(_idPinBuf===adminPin){
+    el('id-pin-modal').classList.remove('open');
+    _idPinBuf='';
+    idUpdPinDots();
+    if(_idPinCallback){var cb=_idPinCallback;_idPinCallback=null;cb();}
+  } else {
+    el('id-pin-err').textContent='PIN incorrecto.';
+    _idPinBuf='';idUpdPinDots();
+    if(navigator.vibrate)navigator.vibrate(200);
+  }
+}
+function idTab(t){
+  _idTab=t;
+  el('tab-emcurso').classList.toggle('on',t==='emcurso');
+  el('tab-fechados').classList.toggle('on',t==='fechados');
+  renderIDProj();
+}
+
+function renderIDProj(){
+  ID_PROJ=ls('ac_id_proj')||[];
+  var list=el('id-proj-list');
+  if(!list)return;
+  var filtered=ID_PROJ.filter(function(p){var ok=_idTab==='emcurso'?!p.fechado:p.fechado;if(!ok)return false;if(isAdmin())return true;return !p.uid||p.uid===(CUR?CUR.id:null);});
+  if(filtered.length===0){
+    list.innerHTML='<div class="al ali"><span class="aic">ℹ️</span><div>'+(
+      _idTab==='emcurso'?'Sem projetos em curso. Cria um novo projeto.':'Sem projetos fechados.'
+    )+'</div></div>';
+    return;
+  }
+  var h='';
+  filtered.forEach(function(p){
+    var nPiloto=(p.receitas||[]).length;
+    var nInd=(p.receitasInd||[]).length;
+    h+='<div style="background:#fff;border:1.5px solid #c4b5fd;border-radius:13px;padding:14px;margin-bottom:10px;">';
+    // Header do projeto (clicável para abrir detalhe)
+    h+='<div onclick="idOpenProj(\''+p.id+'\')" style="display:flex;align-items:center;gap:12px;cursor:pointer;margin-bottom:12px;">';
+    h+='<div style="width:44px;height:44px;border-radius:50%;background:#f5f3ff;border:2px solid #c4b5fd;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;">🔬</div>';
+    h+='<div style="flex:1;">';
+    h+='<div style="font-size:16px;font-weight:800;color:var(--tx);">'+p.nome+'</div>';
+    h+='<div style="font-size:12px;color:var(--ts);margin-top:2px;">'+nPiloto+' piloto'+(nPiloto!==1?'s':'')+' · '+nInd+' industrial'+(nInd!==1?'s':'')+' · '+new Date(p.criado).toLocaleDateString('pt-PT')+'</div>';
+    h+='</div><div style="font-size:18px;color:var(--ci);">›</div></div>';
+    // 3 botões dentro do projeto
+    h+='<div style="display:flex;gap:7px;flex-wrap:wrap;">';
+    h+='<button class="btn bs bsm" style="flex:1;min-width:0;background:#f5f3ff;border-color:#c4b5fd;color:var(--pu);" onclick="event.stopPropagation();idAbrirPiloto(\''+p.id+'\')">';
+    h+='<span class="bic" style="font-size:16px;">🧪</span><span class="btx"><div class="bt" style="font-size:12px;">Receitas Piloto</div></span></button>';
+    h+='<button class="btn bs bsm" style="flex:1;min-width:0;background:#eff6ff;border-color:#bfdbfe;color:var(--az);" onclick="event.stopPropagation();idAbrirIndustrial(\''+p.id+'\')">';
+    h+='<span class="bic" style="font-size:16px;">🏭</span><span class="btx"><div class="bt" style="font-size:12px;">Receitas Ind.</div></span></button>';
+    if(canEdit()){
+      if(!p.fechado){
+        h+='<button class="btn br bsm" style="flex:0 0 auto;padding:8px 12px;font-size:12px;" onclick="event.stopPropagation();idFecharProj(\''+p.id+'\')" >🔒 Fechar</button>';
+      } else {
+        h+='<button class="btn bg2 bsm" style="flex:0 0 auto;padding:8px 12px;font-size:12px;" onclick="event.stopPropagation();idReabrirProj(\''+p.id+'\')" >🔓 Reabrir</button>';
+      }
+    }
+    h+='</div>';
+    h+='</div>';
+  });
+  list.innerHTML=h;
+}
+
+function idNovoProj(){if(!canEdit()){alert('Apenas Admin e Supervisor podem criar projetos.');return;}
+  var nome=prompt('Nome do novo projeto I&D:');
+  if(!nome||!nome.trim())return;
+  ID_PROJ=ls('ac_id_proj')||[];
+  var p={id:'idp'+Date.now(),nome:nome.trim(),criado:Date.now(),fechado:false,receitas:[],receitasInd:[],uid:CUR?CUR.id:null};
+  ID_PROJ.push(p);
+  sv('ac_id_proj',ID_PROJ);
+  idOpenProj(p.id);
+}
+
+function idOpenProj(pid){
+  ID_PROJ=ls('ac_id_proj')||[];
+  var p=ID_PROJ.find(function(x){return x.id===pid;});
+  if(!p)return;
+  _idCurProjId=pid;
+  document.querySelectorAll('.scr').forEach(function(s){s.classList.remove('on');});
+  el('s-id-proj-det').classList.add('on');
+  window.scrollTo(0,0);
+  el('idpd-title').textContent=p.nome;
+  el('idpd-sub').textContent=(p.fechado?'Fechado':'Em curso');
+  renderIDProjDet(pid);
+}
+
+function renderIDProjDet(pid){
+  ID_PROJ=ls('ac_id_proj')||[];
+  var p=ID_PROJ.find(function(x){return x.id===pid;});
+  if(!p)return;
+  var h='';
+
+  h+='<div style="display:flex;align-items:center;gap:8px;margin-bottom:12px;">';
+  if(canEdit())h+='<button class="btn bgh bsm" style="flex:0 0 auto;" onclick="idRenomearProj(\''+pid+'\')">✏️ Renomear</button>';
+  if(p.fechado){h+='<span class="bdg drr">🔒 Fechado</span>';}
+  h+='</div>';
+
+  h+='<div class="sechdr"><div class="shl">Projeto</div><div class="sht">'+p.nome+'</div></div>';
+
+  // Os 3 botões principais
+  h+='<button class="btn" style="background:#f5f3ff;border:1.5px solid #c4b5fd;color:var(--pu);margin-bottom:8px;" onclick="idAbrirPiloto(\''+pid+'\')">';
+  h+='<span class="bic">🧪</span><span class="btx"><div class="bt">Receitas Piloto</div><div class="bss">'+(p.receitas||[]).length+' versão(ões) registada(s)</div></span><span class="barr">›</span></button>';
+
+  h+='<button class="btn" style="background:#eff6ff;border:1.5px solid #bfdbfe;color:var(--az);margin-bottom:8px;" onclick="idAbrirIndustrial(\''+pid+'\')">';
+  h+='<span class="bic">🏭</span><span class="btx"><div class="bt">Receitas Industriais</div><div class="bss">'+(p.receitasInd||[]).length+' receita(s) — Em Curso / Fechados</div></span><span class="barr">›</span></button>';
+
+  if(canEdit()){
+    if(!p.fechado){
+      h+='<button class="btn br" onclick="idFecharProj(\''+pid+'\')" style="margin-bottom:8px;">';
+      h+='<span class="bic">🔒</span><span class="btx"><div class="bt">Fechar Projeto</div><div class="bss">Passa para a aba "Fechados"</div></span></button>';
+    } else {
+      h+='<button class="btn bg2" onclick="idReabrirProj(\''+pid+'\')" style="margin-bottom:8px;">';
+      h+='<span class="bic">🔓</span><span class="btx"><div class="bt">Reabrir Projeto</div><div class="bss">Move para "Em Curso"</div></span></button>';
+    }
+  }
+
+  // ── Export & Consultar versões (Piloto) ──
+  h+='<div class="card" style="margin-top:10px;">';
+  h+='<div class="ct" style="color:var(--pu);">🧪 Piloto — Versões & Exportar</div>';
+  var recsPil=p.receitas||[];
+  if(recsPil.length===0){
+    h+='<div class="al ali" style="margin-bottom:0;"><span class="aic">ℹ️</span><div>Sem receitas piloto.</div></div>';
+  } else {
+    // All versions
+    h+='<div style="margin-bottom:8px;"><div style="font-size:11px;font-weight:700;color:var(--ts);margin-bottom:6px;text-transform:uppercase;letter-spacing:.05em;">Exportar tudo</div>';
+    h+='<div style="display:flex;gap:6px;flex-wrap:wrap;">';
+    h+='<button class="btn bpu bsm" onclick="idExportProj(\''+pid+'\',\'todas\',\'piloto\',\'html\')">🖨️ PDF/Print</button>';
+    h+='<button class="btn bpu bsm" onclick="idExportProj(\''+pid+'\',\'todas\',\'piloto\',\'excel\')">📊 Excel</button>';
+    h+='<button class="btn bpu bsm" onclick="idExportProj(\''+pid+'\',\'todas\',\'piloto\',\'word\')">📝 Word</button>';
+    h+='</div></div>';
+    // Per version
+    h+='<div style="font-size:11px;font-weight:700;color:var(--ts);margin-bottom:6px;text-transform:uppercase;letter-spacing:.05em;">Por versão</div>';
+    recsPil.forEach(function(r){
+      h+='<div style="background:var(--ci);border-radius:10px;padding:8px 10px;margin-bottom:6px;">';
+      h+='<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:5px;">';
+      h+='<strong style="font-size:13px;">v'+r.versao+'</strong>';
+      h+='<span style="font-size:10px;color:var(--ts);">'+new Date(r.data||Date.now()).toLocaleDateString('pt-PT')+'</span>';
+      h+='</div>';
+      h+='<div style="display:flex;gap:5px;flex-wrap:wrap;">';
+      h+='<button class="btn bs bsm" style="font-size:11px;" onclick="idConsultarVersao(\''+pid+'\',\''+r.id+'\',\'piloto\')">👁️ Ver</button>';
+      h+='<button class="btn bpu bsm" style="font-size:11px;" onclick="idExportProj(\''+pid+'\',\'v'+r.versao+'\',\'piloto\',\'html\')">🖨️ PDF</button>';
+      h+='<button class="btn bpu bsm" style="font-size:11px;" onclick="idExportProj(\''+pid+'\',\'v'+r.versao+'\',\'piloto\',\'excel\')">📊 Excel</button>';
+      h+='<button class="btn bpu bsm" style="font-size:11px;" onclick="idExportProj(\''+pid+'\',\'v'+r.versao+'\',\'piloto\',\'word\')">📝 Word</button>';
+      h+='</div></div>';
+    });
+  }
+  h+='</div>';
+
+  // ── Export & Consultar versões (Industrial) ──
+  h+='<div class="card" style="margin-top:8px;">';
+  h+='<div class="ct" style="color:var(--az);">🏭 Industrial — Versões & Exportar</div>';
+  var recsInd=p.receitasInd||[];
+  if(recsInd.length===0){
+    h+='<div class="al ali" style="margin-bottom:0;"><span class="aic">ℹ️</span><div>Sem receitas industriais.</div></div>';
+  } else {
+    h+='<div style="margin-bottom:8px;"><div style="font-size:11px;font-weight:700;color:var(--ts);margin-bottom:6px;text-transform:uppercase;letter-spacing:.05em;">Exportar tudo</div>';
+    h+='<div style="display:flex;gap:6px;flex-wrap:wrap;">';
+    h+='<button class="btn bbl bsm" onclick="idExportProj(\''+pid+'\',\'todas\',\'industrial\',\'html\')">🖨️ PDF/Print</button>';
+    h+='<button class="btn bbl bsm" onclick="idExportProj(\''+pid+'\',\'todas\',\'industrial\',\'excel\')">📊 Excel</button>';
+    h+='<button class="btn bbl bsm" onclick="idExportProj(\''+pid+'\',\'todas\',\'industrial\',\'word\')">📝 Word</button>';
+    h+='</div></div>';
+    h+='<div style="font-size:11px;font-weight:700;color:var(--ts);margin-bottom:6px;text-transform:uppercase;letter-spacing:.05em;">Por versão</div>';
+    recsInd.forEach(function(r){
+      h+='<div style="background:var(--ci);border-radius:10px;padding:8px 10px;margin-bottom:6px;">';
+      h+='<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:5px;">';
+      h+='<strong style="font-size:13px;">v'+r.versao+'</strong>';
+      h+='<span style="font-size:10px;color:var(--ts);">'+new Date(r.data||Date.now()).toLocaleDateString('pt-PT')+'</span>';
+      h+='</div>';
+      h+='<div style="display:flex;gap:5px;flex-wrap:wrap;">';
+      h+='<button class="btn bs bsm" style="font-size:11px;" onclick="idConsultarVersao(\''+pid+'\',\''+r.id+'\',\'industrial\')">👁️ Ver</button>';
+      h+='<button class="btn bbl bsm" style="font-size:11px;" onclick="idExportProj(\''+pid+'\',\'v'+r.versao+'\',\'industrial\',\'html\')">🖨️ PDF</button>';
+      h+='<button class="btn bbl bsm" style="font-size:11px;" onclick="idExportProj(\''+pid+'\',\'v'+r.versao+'\',\'industrial\',\'excel\')">📊 Excel</button>';
+      h+='<button class="btn bbl bsm" style="font-size:11px;" onclick="idExportProj(\''+pid+'\',\'v'+r.versao+'\',\'industrial\',\'word\')">📝 Word</button>';
+      h+='</div></div>';
+    });
+  }
+  h+='</div>';
+
+  h+='<button class="btn-back" onclick="goTo(\'s-id-proj\')" style="margin-top:8px;">← Voltar a Projetos</button>';
+  el('idpd-body').innerHTML=h;
+}
+
+// ═══════════════════════════════════════════
+// RECEITAS PILOTO
+// ═══════════════════════════════════════════
+function idAbrirPiloto(pid){
+  _idCurProjId=pid;
+  _idRecMode='piloto';
+  ID_PROJ=ls('ac_id_proj')||[];
+  var p=ID_PROJ.find(function(x){return x.id===pid;});
+  if(!p)return;
+  document.querySelectorAll('.scr').forEach(function(s){s.classList.remove('on');});
+  el('s-id-piloto').classList.add('on');
+  el('idpiloto-title').textContent='🧪 Receitas Piloto';
+  el('idpiloto-sub').textContent=p.nome;
+  window.scrollTo(0,0);
+  renderPiloto(pid);
+}
+
+function renderPiloto(pid){
+  ID_PROJ=ls('ac_id_proj')||[];
+  var p=ID_PROJ.find(function(x){return x.id===pid;});
+  if(!p)return;
+  var h='';
+  if(!p.fechado){
+    if(canEdit())h+='<button class="btn bpu" onclick="idPrepNovaReceita(\''+pid+'\',\'piloto\')" style="margin-bottom:12px;">';
+    h+='<span class="bic">+</span><span class="btx"><div class="bt">Nova Receita Piloto</div><div class="bss">Nova versão de desenvolvimento</div></span></button>';
+  }
+  var recs=p.receitas||[];
+  if(recs.length===0){
+    h+='<div class="al ali"><span class="aic">ℹ️</span><div>Sem receitas piloto. Cria a primeira.</div></div>';
+  } else {
+    recs.slice().reverse().forEach(function(r){
+      h+=idRecCard(r,pid,'piloto');
+    });
+  }
+  h+='<button class="btn-back" onclick="idOpenProj(\''+pid+'\')">← Voltar ao Projeto</button>';
+  el('idpiloto-body').innerHTML=h;
+}
+
+// ═══════════════════════════════════════════
+// RECEITAS INDUSTRIAIS
+// ═══════════════════════════════════════════
+function idAbrirIndustrial(pid){
+  _idCurProjId=pid;
+  _idRecMode='industrial';
+  ID_PROJ=ls('ac_id_proj')||[];
+  var p=ID_PROJ.find(function(x){return x.id===pid;});
+  if(!p)return;
+  document.querySelectorAll('.scr').forEach(function(s){s.classList.remove('on');});
+  el('s-id-industrial').classList.add('on');
+  el('idindustrial-title').textContent='🏭 Receitas Industriais';
+  el('idindustrial-sub').textContent=p.nome;
+  window.scrollTo(0,0);
+  _idIndTab='emcurso';
+  renderIndustrial(pid);
+}
+
+function renderIndustrial(pid){
+  ID_PROJ=ls('ac_id_proj')||[];
+  var p=ID_PROJ.find(function(x){return x.id===pid;});
+  if(!p)return;
+  var h='';
+  // Tabs
+  h+='<div class="tog" id="ind-tabs">';
+  h+='<button class="tgb'+(_idIndTab==='emcurso'?' on':'')+'" onclick="idIndTab(\'emcurso\')">Em Curso</button>';
+  h+='<button class="tgb'+(_idIndTab==='fechados'?' on':'')+'" onclick="idIndTab(\'fechados\')">Fechados</button>';
+  h+='</div>';
+
+  if(_idIndTab==='emcurso'){
+    if(!p.fechado){
+      if(canEdit())h+='<button class="btn bbl" onclick="idPrepNovaReceita(\''+pid+'\',\'industrial\')" style="margin-bottom:12px;">';
+      h+='<span class="bic">+</span><span class="btx"><div class="bt">Nova Receita Industrial</div><div class="bss">Importar de Piloto ou Industrial anterior</div></span></button>';
+    }
+    var ativos=(p.receitasInd||[]).filter(function(r){return !r.fechada;});
+    if(ativos.length===0){
+      h+='<div class="al ali"><span class="aic">ℹ️</span><div>Sem receitas industriais em curso.</div></div>';
+    } else {
+      ativos.slice().reverse().forEach(function(r){h+=idRecCard(r,pid,'industrial');});
+    }
+  } else {
+    var fechados=(p.receitasInd||[]).filter(function(r){return r.fechada;});
+    if(fechados.length===0){
+      h+='<div class="al ali"><span class="aic">ℹ️</span><div>Sem receitas industriais fechadas.</div></div>';
+    } else {
+      fechados.slice().reverse().forEach(function(r){
+        h+=idRecCard(r,pid,'industrial');
+        if(canEdit())h+='<div style="margin:-4px 0 8px;"><button class="btn bs bsm" style="width:auto;" onclick="idReabrirRecInd(\''+pid+'\',\''+r.id+'\')">🔓 Reabrir</button></div>';
+      });
+    }
+  }
+  h+='<button class="btn-back" onclick="idOpenProj(\''+pid+'\')">← Voltar ao Projeto</button>';
+  el('idindustrial-body').innerHTML=h;
+}
+
+function idIndTab(t){
+  _idIndTab=t;
+  renderIndustrial(_idCurProjId);
+}
+
+function idFecharRecInd(pid,rid){
+  if(!confirm('Fechar esta receita industrial? Ficará em "Fechados".'))return;
+  ID_PROJ=ls('ac_id_proj')||[];
+  var p=ID_PROJ.find(function(x){return x.id===pid;});
+  if(!p)return;
+  var r=(p.receitasInd||[]).find(function(x){return x.id===rid;});
+  if(r){r.fechada=true;sv('ac_id_proj',ID_PROJ);}
+  renderIndustrial(pid);
+}
+
+function idReabrirRecInd(pid,rid){
+  ID_PROJ=ls('ac_id_proj')||[];
+  var p=ID_PROJ.find(function(x){return x.id===pid;});
+  if(!p)return;
+  var r=(p.receitasInd||[]).find(function(x){return x.id===rid;});
+  if(r){r.fechada=false;sv('ac_id_proj',ID_PROJ);}
+  _idIndTab='emcurso';
+  renderIndustrial(pid);
+}
+
+// Card reutilizável para receita (piloto ou industrial)
+function idRecCard(r,pid,modo){
+  var isFechada=r.fechada||false;
+  var borderColor=modo==='piloto'?'#e9d5ff':'#bfdbfe';
+  var headerColor=modo==='piloto'?'var(--pu)':'var(--az)';
+  var h='<div style="background:#fff;border:1.5px solid '+borderColor+';border-radius:13px;padding:14px;margin-bottom:8px;">';
+  h+='<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">';
+  h+='<div style="font-size:15px;font-weight:800;color:'+headerColor+';">v'+r.versao+(isFechada?' <span class="bdg drr" style="font-size:10px;">Fechada</span>':'')+'</div>';
+  h+='<div style="display:flex;align-items:center;gap:8px;">';
+  h+='<div style="font-size:10px;color:var(--ts);">'+new Date(r.data).toLocaleDateString('pt-PT',{day:'2-digit',month:'short',year:'numeric'})+'</div>';
+  h+='<button class="btn bgh bsm" style="padding:5px 10px;width:auto;font-size:11px;" onclick="idEditarReceita(\''+pid+'\',\''+r.id+'\',\''+modo+'\')">✏️ Editar</button>';
+  if(modo==='industrial'&&!isFechada){
+    h+='<button class="btn br bsm" style="padding:5px 10px;width:auto;font-size:11px;" onclick="idFecharRecInd(\''+pid+'\',\''+r.id+'\')">🔒</button>';
+  }
+  h+='</div></div>';
+  if(r.notas)h+='<div style="font-size:12px;color:var(--tx);margin-bottom:8px;font-style:italic;">'+r.notas+'</div>';
+  if(r.ingredientes&&r.ingredientes.length>0){
+    h+='<div style="font-size:11px;font-weight:700;color:var(--ts);text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px;">Ingredientes</div>';
+    h+='<div style="overflow-x:auto;"><table class="tbl" style="font-size:11px;">';
+    h+='<thead><tr><th>Ingrediente</th><th>Qtd</th><th>Lote</th><th>Foto</th></tr></thead><tbody>';
+    r.ingredientes.forEach(function(ig){
+      var fotoCell=ig.fotoLote?'<img src="'+ig.fotoLote+'" style="width:36px;height:36px;object-fit:cover;border-radius:6px;cursor:pointer;" onclick="idViewImg(\''+ig.fotoLote+'\')"/>':'—';
+      h+='<tr><td style="font-weight:600;">'+ig.nome+'</td><td>'+ig.qty+(ig.unit||'')+'</td><td style="color:var(--ts);">'+(ig.lote||'—')+'</td><td>'+fotoCell+'</td></tr>';
+    });
+    h+='</tbody></table></div>';
+  }
+  var tt=r.temps||{};
+  var tempoArr=[];
+  if(tt.amassLento)tempoArr.push('1ªV: '+tt.amassLento+'min');
+  if(tt.amassRapido)tempoArr.push('2ªV: '+tt.amassRapido+'min');
+  if(tt.bulk)tempoArr.push('Bulk: '+tt.bulk+'min');
+  if(tt.ferFinal)tempoArr.push('Baneton: '+tt.ferFinal+'min');
+  if(tt.forno)tempoArr.push('Forno: '+tt.forno+'min');
+  if(tempoArr.length>0){
+    h+='<div style="font-size:11px;font-weight:700;color:var(--ts);text-transform:uppercase;letter-spacing:.06em;margin:8px 0 4px;">Tempos</div>';
+    h+='<div style="display:flex;flex-wrap:wrap;gap:5px;">';
+    tempoArr.forEach(function(t){h+='<span class="bdg dpu">'+t+'</span>';});
+    h+='</div>';
+  }
+  if(r.nPaes||r.pesoMassa||r.pesoCozido){
+    h+='<div style="display:flex;flex-wrap:wrap;gap:5px;margin-top:6px;">';
+    if(r.nPaes)h+='<span class="bdg dok">'+r.nPaes+' pães</span>';
+    if(r.pesoMassa)h+='<span class="bdg dbl">Massa: '+r.pesoMassa+'g</span>';
+    if(r.pesoCozido)h+='<span class="bdg dok">Cozido: '+r.pesoCozido+'g</span>';
+    h+='</div>';
+  }
+  if(r.processo)h+='<div style="font-size:12px;color:var(--tx);margin-top:8px;padding:10px;background:var(--bg);border-radius:8px;line-height:1.5;">'+r.processo.replace(/\n/g,'<br>')+'</div>';
+  if(r.fotos&&r.fotos.length>0){
+    h+='<div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;">';
+    r.fotos.forEach(function(f,fi){
+      h+='<img src="'+f+'" onclick="idViewFoto(\''+pid+'\',\''+r.id+'\','+fi+',\''+modo+'\')" style="width:72px;height:72px;object-fit:cover;border-radius:8px;border:1.5px solid '+borderColor+';cursor:pointer;"/>';
+    });
+    h+='</div>';
+  }
+  h+='</div>';
+  return h;
+}
+
+function idFecharProj(pid){if(!canEdit()){alert('Sem permissão.');return;}
+  if(!confirm('Fechar projeto? Ficará em "Fechados" e não receberá novas receitas.'))return;
+  ID_PROJ=ls('ac_id_proj')||[];
+  var p=ID_PROJ.find(function(x){return x.id===pid;});
+  if(p){p.fechado=true;sv('ac_id_proj',ID_PROJ);}
+  renderIDProj();
+}
+
+function idReabrirProj(pid){if(!canEdit()){alert('Sem permissão.');return;}
+  ID_PROJ=ls('ac_id_proj')||[];
+  var p=ID_PROJ.find(function(x){return x.id===pid;});
+  if(p){p.fechado=false;sv('ac_id_proj',ID_PROJ);}
+  renderIDProj();
+}
+
+function idRenomearProj(pid){if(!canEdit()){alert('Apenas Admin e Supervisor podem renomear projetos.');return;}
+  idPinRequest('PIN do Admin para renomear projeto', function(){
+    var novoNome=prompt('Novo nome do projeto:');
+    if(!novoNome||!novoNome.trim())return;
+    ID_PROJ=ls('ac_id_proj')||[];
+    var p=ID_PROJ.find(function(x){return x.id===pid;});
+    if(p){p.nome=novoNome.trim();sv('ac_id_proj',ID_PROJ);}
+    idOpenProj(pid);
+  });
+}
+
+// ═══════════════════════════════════════════
+// BASE GLOBAL DE INGREDIENTES
+// ═══════════════════════════════════════════
+function idAbrirBaseIngredientes(){
+  document.querySelectorAll('.scr').forEach(function(s){s.classList.remove('on');});
+  el('s-id-ingredientes').classList.add('on');
+  window.scrollTo(0,0);
+  renderBaseIngredientes();
+}
+
+function renderBaseIngredientes(filtro){
+  ID_ING_BASE=ls('ac_ing_base')||[];
+  var lista=filtro?ID_ING_BASE.filter(function(ig){
+    var f=filtro.toLowerCase();
+    return ig.nome.toLowerCase().includes(f)||(ig.referencia||'').toLowerCase().includes(f)||(ig.fornecedor||'').toLowerCase().includes(f);
+  }):ID_ING_BASE;
+  var h='<div class="sechdr"><div class="shl">Unidade</div><div class="sht">'+ID_ING_BASE.length+' ingredientes</div></div>';
+  h+='<div style="display:flex;gap:8px;margin-bottom:10px;">';
+  h+='<button class="btn bbl bsm" style="flex:1;" onclick="idNovoIngBase()"><span class="bic">+</span><span class="btx"><div class="bt">Novo</div></span></button>';
+  h+='<label for="igb-import-inp" class="btn bs bsm" style="flex:1;cursor:pointer;"><span class="bic">📥</span><span class="btx"><div class="bt">Importar lista</div></span></label>';
+  h+='<input type="file" id="igb-import-inp" accept=".xlsx,.xls,.csv" style="display:none;" onchange="igbImportarLista(this)"/>';
+  h+='<button class="btn bgh bsm" style="flex:0 0 auto;padding:10px 14px;" onclick="igbExportarLista()" title="Exportar">📤</button>';
+  h+='</div>';
+  h+='<div style="position:relative;margin-bottom:12px;">';
+  h+='<input type="text" id="igb-search" value="'+(filtro||'')+'" placeholder="🔍 Pesquisar nome, código ERP..." oninput="igbFiltrar(this.value)"/>';
+  if(filtro)h+='<button onclick="igbFiltrar(\'\');" style="position:absolute;right:10px;top:50%;transform:translateY(-50%);background:none;border:none;font-size:16px;cursor:pointer;color:#888;">✕</button>';
+  h+='</div>';
+  if(lista.length===0){
+    h+=filtro?'<div class="al ali"><span class="aic">🔍</span><div>Nenhum resultado para "<strong>'+filtro+'</strong>".</div></div>':'<div class="al ali"><span class="aic">ℹ️</span><div>Sem ingredientes. Adiciona o primeiro.</div></div>';
+  } else {
+    lista.forEach(function(ig){
+      var nHL=filtro?ig.nome.replace(new RegExp('('+filtro.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','gi'),'<mark style="background:#fef08a;border-radius:3px;">$1</mark>'):ig.nome;
+      h+='<div style="background:#fff;border:1.5px solid #bfdbfe;border-radius:13px;padding:12px 14px;margin-bottom:8px;">';
+      h+='<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">';
+      h+='<div style="flex:1;min-width:0;">';
+      h+='<div style="font-size:14px;font-weight:800;color:var(--az);">'+nHL+'</div>';
+      if(ig.referencia)h+='<span style="font-size:10px;font-family:monospace;background:#dbeafe;color:#1d4ed8;padding:1px 7px;border-radius:8px;display:inline-block;margin-top:2px;">'+ig.referencia+'</span>';
+      if(ig.fornecedor)h+='<div style="font-size:11px;color:var(--ts);margin-top:2px;">'+ig.fornecedor+'</div>';
+      h+='</div>';
+      h+='<div style="display:flex;gap:6px;flex-shrink:0;">';
+      h+='<button class="btn bgh bsm" style="padding:5px 10px;width:auto;font-size:11px;" onclick="idEditIngBase(\''+ig.id+'\')">✏️</button>';
+      h+='<button class="btn br bsm" style="padding:5px 10px;width:auto;font-size:11px;" onclick="idRemIngBase(\''+ig.id+'\')">✕</button>';
+      h+='</div></div>';
+      if(ig.notas)h+='<div style="font-size:11px;color:var(--ts);margin-top:5px;font-style:italic;">'+ig.notas+'</div>';
+      h+='</div>';
+    });
+  }
+  h+='<button class="btn-back" onclick="goTo(\'s-id-proj\')">← Voltar a Projetos</button>';
+  el('id-ing-body').innerHTML=h;
+  if(filtro!==undefined){var s=el('igb-search');if(s){s.focus();s.setSelectionRange(s.value.length,s.value.length);}}
+}
+function igbFiltrar(v){renderBaseIngredientes(v);}
+function igbImportarLista(input){
+  var file=input.files[0];if(!file)return;
+  var ext=file.name.split('.').pop().toLowerCase();
+  var reader=new FileReader();
+  reader.onload=function(e){
+    try{
+      var base=ls('ac_ing_base')||[];
+      var added=0,skipped=0,rows=[];
+      if(ext==='csv'){rows=e.target.result.split('\n').map(function(r){return r.split(/[,;\t]/);});}
+      else{var wb=XLSX.read(new Uint8Array(e.target.result),{type:'array'});rows=XLSX.utils.sheet_to_json(wb.Sheets[wb.SheetNames[0]],{header:1,defval:''});}
+      rows.forEach(function(row,ri){
+        if(ri===0)return;
+        var nome=String(row[0]||'').trim(),cod=String(row[1]||'').trim(),forn=String(row[2]||'').trim();
+        if(!nome||nome.length<2)return;
+        var ex=base.find(function(b){return b.nome.toLowerCase()===nome.toLowerCase();});
+        if(!ex){base.push({id:'ing'+Date.now()+added,nome:nome,referencia:cod,fornecedor:forn,notas:'',criado:Date.now()});added++;}
+        else{if(cod&&!ex.referencia)ex.referencia=cod;if(forn&&!ex.fornecedor)ex.fornecedor=forn;skipped++;}
+      });
+      sv('ac_ing_base',base);
+      alert('✅ '+added+' novos adicionados · '+skipped+' já existiam');
+      logAudit('Ingredientes','Importou lista',added+' novos');
+      renderBaseIngredientes();
+    }catch(err){alert('Erro: '+err.message);}
+    input.value='';
+  };
+  if(ext==='csv')reader.readAsText(file);else reader.readAsArrayBuffer(file);
+}
+function igbExportarLista(){
+  var base=ls('ac_ing_base')||[];
+  if(!base.length){alert('Sem ingredientes para exportar.');return;}
+  _xlsxExport(base.map(function(ig){return{'Nome':ig.nome,'Código ERP':ig.referencia||'','Fornecedor':ig.fornecedor||'','Notas':ig.notas||''};}), 'Ingredientes','base_ingredientes');
+}
+
+function idNovoIngBase(){
+  var nome=prompt('Nome do ingrediente:');
+  if(!nome||!nome.trim())return;
+  ID_ING_BASE=ls('ac_ing_base')||[];
+  var ig={id:'ing'+Date.now(),nome:nome.trim(),fornecedor:'',referencia:'',notas:'',fichaTecnica:null};
+  ID_ING_BASE.push(ig);
+  sv('ac_ing_base',ID_ING_BASE);
+  idEditIngBase(ig.id);
+}
+
+function idEditIngBase(igid){
+  ID_ING_BASE=ls('ac_ing_base')||[];
+  var ig=ID_ING_BASE.find(function(x){return x.id===igid;});
+  if(!ig)return;
+  var h='';
+  h+='<div class="sechdr"><div class="shl">Ingrediente</div><div class="sht">'+ig.nome+'</div></div>';
+  h+='<div class="card">';
+  h+='<div class="field"><label>Nome</label><input type="text" id="igb-nome" value="'+ig.nome+'"/></div>';
+  h+='<div class="field"><label>Fornecedor</label><input type="text" id="igb-forn" value="'+(ig.fornecedor||'')+'" placeholder="Ex: Cerealis"/></div>';
+  h+='<div class="field"><label>Código Interno ERP</label><input type="text" id="igb-ref" value="'+(ig.referencia||'')+'" placeholder="Ex: MAT-001"/></div>';
+  h+='<div class="field"><label>Notas</label><input type="text" id="igb-notas" value="'+(ig.notas||'')+'" placeholder="Observações, alergénios..."/></div>';
+  h+='</div>';
+  h+='<div class="card">';
+  h+='<div class="ct" style="color:var(--az);">📄 Ficha Técnica</div>';
+  if(ig.fichaTecnica){
+    h+='<div class="al alok" style="margin-bottom:8px;"><span class="aic">✅</span><div>Ficha técnica carregada.</div></div>';
+    h+='<button class="btn bs bsm" onclick="idVerFicha(\''+igid+'\')" style="margin-bottom:6px;">👁️ Ver Ficha</button>';
+    h+='<button class="btn br bsm" onclick="idRemFichaBase(\''+igid+'\')">✕ Remover Ficha</button>';
+  } else {
+    h+='<div class="al ali" style="margin-bottom:8px;"><span class="aic">ℹ️</span><div>Sem ficha técnica. Podes anexar uma imagem ou PDF.</div></div>';
+    h+='<button class="btn bbl bsm" onclick="el(\'igb-ficha-input\').click()">📎 Anexar Ficha Técnica</button>';
+  }
+  h+='<input type="file" id="igb-ficha-input" accept="image/*,application/pdf" style="display:none;" onchange="igbFichaSelected(this,\''+igid+'\')"/>';
+  h+='</div>';
+  h+='<button class="btn bbl" onclick="idSalvarIngBase(\''+igid+'\')" style="margin-bottom:8px;">💾 Guardar</button>';
+  h+='<button class="btn-back" onclick="renderBaseIngredientes()">← Cancelar</button>';
+  el('id-ing-body').innerHTML=h;
+}
+
+function idSalvarIngBase(igid){
+  ID_ING_BASE=ls('ac_ing_base')||[];
+  var ig=ID_ING_BASE.find(function(x){return x.id===igid;});
+  if(!ig)return;
+  ig.nome=el('igb-nome').value.trim()||ig.nome;
+  ig.fornecedor=el('igb-forn').value.trim();
+  ig.referencia=el('igb-ref').value.trim();
+  ig.notas=el('igb-notas').value.trim();
+  sv('ac_ing_base',ID_ING_BASE);
+  renderBaseIngredientes();
+}
+
+function igbFichaSelected(input,igid){
+  var file=input.files[0];if(!file)return;
+  var reader=new FileReader();
+  reader.onload=function(e){
+    ID_ING_BASE=ls('ac_ing_base')||[];
+    var ig=ID_ING_BASE.find(function(x){return x.id===igid;});
+    if(ig){ig.fichaTecnica=e.target.result;ig.fichaTecnicaNome=file.name;ig.fichaTecnicaTipo=file.type;sv('ac_ing_base',ID_ING_BASE);}
+    idEditIngBase(igid);
+  };
+  reader.readAsDataURL(file);
+  input.value='';
+}
+
+function idRemFichaBase(igid){
+  if(!confirm('Remover ficha técnica?'))return;
+  ID_ING_BASE=ls('ac_ing_base')||[];
+  var ig=ID_ING_BASE.find(function(x){return x.id===igid;});
+  if(ig){ig.fichaTecnica=null;ig.fichaTecnicaNome=null;ig.fichaTecnicaTipo=null;sv('ac_ing_base',ID_ING_BASE);}
+  idEditIngBase(igid);
+}
+
+function idVerFicha(igid){
+  ID_ING_BASE=ls('ac_ing_base')||[];
+  var ig=ID_ING_BASE.find(function(x){return x.id===igid;});
+  if(!ig||!ig.fichaTecnica)return;
+  var w=window.open('','_blank');
+  if(w){
+    if(ig.fichaTecnicaTipo&&ig.fichaTecnicaTipo.indexOf('pdf')>=0){
+      w.document.write('<html><body style="margin:0;"><embed src="'+ig.fichaTecnica+'" width="100%" height="100%" type="application/pdf"/></body></html>');
+    } else {
+      w.document.write('<html><body style="margin:0;background:#000;display:flex;align-items:center;justify-content:center;min-height:100vh;"><img src="'+ig.fichaTecnica+'" style="max-width:100%;max-height:100vh;object-fit:contain;"/></body></html>');
+    }
+    w.document.close();
+  }
+}
+
+function idRemIngBase(igid){
+  if(!confirm('Remover este ingrediente da base global?'))return;
+  ID_ING_BASE=ls('ac_ing_base')||[];
+  ID_ING_BASE=ID_ING_BASE.filter(function(x){return x.id!==igid;});
+  sv('ac_ing_base',ID_ING_BASE);
+  renderBaseIngredientes();
+}
+
+// ═══════════════════════════════════════════
+// NOVA RECEITA (Piloto ou Industrial)
+// ═══════════════════════════════════════════
+function idPrepNovaReceita(pid, modo){
+  ID_PROJ=ls('ac_id_proj')||[];
+  var p=ID_PROJ.find(function(x){return x.id===pid;});
+  if(!p)return;
+  _idCurProjId=pid;
+  _idRecMode=modo||'piloto';
+  var recs=modo==='industrial'?(p.receitasInd||[]):(p.receitas||[]);
+  var anterior=recs.length>0?recs[recs.length-1]:null;
+
+  if(!anterior && _idRecMode!=='industrial'){
+    // Primeira receita piloto — vai direto para form nova
+    _idNewRecBase={copy:'nova',recBase:null};
+    idOpenRecForm();
+    return;
+  }
+
+  // Para industrial: pergunta se importa de Piloto, Industrial anterior, ou começa do zero
+  if(_idRecMode==='industrial'){
+    var recsPiloto=p.receitas||[];
+    var ultimaPiloto=recsPiloto.length>0?recsPiloto[recsPiloto.length-1]:null;
+    var h='';
+    h+='<div class="sechdr"><div class="shl">Nova Receita Industrial</div><div class="sht">Importar base de...</div></div>';
+    h+='<div class="al ali" style="margin-bottom:12px;"><span class="aic">ℹ️</span><div>Escolhe de onde importar os dados base.</div></div>';
+    if(ultimaPiloto){
+      h+='<button class="btn bpu" onclick="idSelBase(\'tudo\',\'piloto\')" style="margin-bottom:8px;">';
+      h+='<span class="bic">🧪</span><span class="btx"><div class="bt">Importar de Receita Piloto</div><div class="bss">Usar v'+ultimaPiloto.versao+' (mais recente)</div></span></button>';
+    }
+    if(anterior){
+      h+='<button class="btn bbl" onclick="idSelBase(\'tudo\',\'industrial\')" style="margin-bottom:8px;">';
+      h+='<span class="bic">🏭</span><span class="btx"><div class="bt">Importar de Industrial Anterior</div><div class="bss">Usar v'+anterior.versao+'</div></span></button>';
+    }
+    h+='<button class="btn bgh" onclick="idSelBase(\'nova\',null)" style="margin-bottom:12px;">';
+    h+='<span class="bic">✨</span><span class="btx"><div class="bt">Receita nova</div><div class="bss">Começar do zero</div></span></button>';
+    h+='<button class="btn-back" onclick="idAbrirIndustrial(\''+pid+'\')">← Cancelar</button>';
+    document.querySelectorAll('.scr').forEach(function(s){s.classList.remove('on');});
+    el('s-id-receita').classList.add('on');
+    el('idr-title').textContent='Nova Receita Industrial';
+    el('idr-body').innerHTML=h;
+    window.scrollTo(0,0);
+    return;
+  }
+
+  // Perguntar se usa anterior (piloto)
+  var h='';
+  h+='<div class="sechdr"><div class="shl">Nova Receita Piloto</div><div class="sht">Baseada em v'+anterior.versao+'?</div></div>';
+  h+='<div class="al ali" style="margin-bottom:12px;"><span class="aic">ℹ️</span><div>Tens uma receita anterior (v'+anterior.versao+'). Queres usar como base?</div></div>';
+
+  h+='<button class="btn bpu" onclick="idSelBase(\'tudo\',null)" style="margin-bottom:8px;">';
+  h+='<span class="bic">📋</span><span class="btx"><div class="bt">Copiar tudo</div><div class="bss">Ingredientes + processo + tempos</div></span></button>';
+
+  h+='<button class="btn bs" onclick="idSelBase(\'ingredientes\',null)" style="margin-bottom:8px;">';
+  h+='<span class="bic">🧪</span><span class="btx"><div class="bt">Só ingredientes</div><div class="bss">Copiar ingredientes e quantidades</div></span></button>';
+
+  h+='<button class="btn bs" onclick="idSelBase(\'processo\',null)" style="margin-bottom:8px;">';
+  h+='<span class="bic">📝</span><span class="btx"><div class="bt">Só processo</div><div class="bss">Copiar tempos, temperaturas e descrição</div></span></button>';
+
+  h+='<button class="btn bgh" onclick="idSelBase(\'nova\',null)" style="margin-bottom:12px;">';
+  h+='<span class="bic">✨</span><span class="btx"><div class="bt">Receita nova</div><div class="bss">Começar do zero</div></span></button>';
+
+  h+='<button class="btn-back" onclick="idAbrirPiloto(\''+pid+'\')">← Cancelar</button>';
+
+  document.querySelectorAll('.scr').forEach(function(s){s.classList.remove('on');});
+  el('s-id-receita').classList.add('on');
+  el('idr-title').textContent='Nova Receita Piloto';
+  el('idr-body').innerHTML=h;
+  window.scrollTo(0,0);
+}
+
+function idSelBase(copyMode, sourceOverride){
+  ID_PROJ=ls('ac_id_proj')||[];
+  var p=ID_PROJ.find(function(x){return x.id===_idCurProjId;});
+  if(!p)return;
+  var recs;
+  if(sourceOverride==='piloto'){
+    recs=p.receitas||[];
+  } else if(sourceOverride==='industrial'){
+    recs=p.receitasInd||[];
+  } else {
+    recs=_idRecMode==='industrial'?(p.receitasInd||[]):(p.receitas||[]);
+  }
+  var anterior=recs.length>0?recs[recs.length-1]:null;
+  _idNewRecBase={copy:copyMode,recBase:anterior};
+  idOpenRecForm();
+}
+
+function idOpenRecForm(){
+  var pid=_idCurProjId;
+  ID_PROJ=ls('ac_id_proj')||[];
+  var p=ID_PROJ.find(function(x){return x.id===pid;});
+  if(!p)return;
+  var recs=_idRecMode==='industrial'?(p.receitasInd||[]):(p.receitas||[]);
+  var nextV=recs.length+1;
+  var base=(_idNewRecBase&&_idNewRecBase.recBase)||null;
+  var mode=_idNewRecBase?_idNewRecBase.copy:'nova';
+  var isInd=_idRecMode==='industrial';
+
+  var prefIng=(mode==='tudo'||mode==='ingredientes')&&base?base.ingredientes||[]:[];
+  var prefTemps=(mode==='tudo'||mode==='processo')&&base?base.temps||{}:{};
+  var prefProcesso=(mode==='tudo'||mode==='processo')&&base?base.processo||'':'';
+  var prefNPaes=base&&(mode==='tudo')?base.nPaes||'':'';
+  var prefPesoMassa=base&&(mode==='tudo')?base.pesoMassa||'':'';
+  var prefPesoCozido=base&&(mode==='tudo')?base.pesoCozido||'':'';
+
+  document.querySelectorAll('.scr').forEach(function(s){s.classList.remove('on');});
+  el('s-id-receita').classList.add('on');
+  el('idr-title').textContent='v'+nextV+' — '+p.nome+(isInd?' (Industrial)':' (Piloto)');
+  window.scrollTo(0,0);
+  _ingFotos={};
+
+  var h='';
+
+  // Ajustar produção ao copiar (se tem base com nPaes)
+  if(base&&prefIng.length>0){
+    var baseNPaes=base.nPaes||0;
+    h+='<div class="card" style="border-color:#bfdbfe;">';
+    h+='<div class="ct" style="color:var(--az);">⚖️ Ajustar Produção</div>';
+    h+='<div class="al ali" style="margin-bottom:10px;"><span class="aic">ℹ️</span><div>Ajusta o factor de escala — as quantidades dos ingredientes são recalculadas proporcionalmente.</div></div>';
+    h+='<div class="g2">';
+    h+='<div class="field"><label>Nº Pães base</label><input type="number" id="adj-base" value="'+(baseNPaes||1)+'" min="1" step="1" oninput="idAjustarProd()"/></div>';
+    h+='<div class="field"><label>Nº Pães alvo</label><input type="number" id="adj-alvo" value="'+(baseNPaes||1)+'" min="1" step="1" oninput="idAjustarProd()"/></div>';
+    h+='</div>';
+    h+='<div style="font-size:13px;color:var(--ts);">Factor: <strong id="adj-factor">1.00×</strong></div>';
+    h+='</div>';
+  }
+
+  // Ingredientes com autocomplete
+  h+='<div class="card">';
+  h+='<div class="ct" style="color:'+(isInd?'var(--az)':'var(--pu)')+';">'+(isInd?'🏭':'🧪')+' Ingredientes</div>';
+  if(canEdit()){var importMode=isInd?'industrial':'piloto';h+='<div style="margin-bottom:10px;"><div onclick="idSetImportMode(this.dataset.mode)" data-mode="'+importMode+'"><label for="id-rec-form-imp" class="btn bgh bsm" style="cursor:pointer;">📥 Importar do Excel</label><input type="file" id="id-rec-form-imp" accept=".xlsx,.xls" style="display:none;" onchange="idImportExcelParsed(this)"/></div></div>';}
+  h+='<div id="idr-ing-list">';
+  if(prefIng.length>0){
+    prefIng.forEach(function(ig,i){h+=idIngRow(i,ig.nome,ig.qty,ig.unit,ig.lote,ig.fotoLote||'');});
+  } else {
+    h+=idIngRow(0,'','','g','','');
+  }
+  h+='</div>';
+  if(canEdit())h+='<button class="btn bs bsm" onclick="idAddIng()" style="margin-top:6px;">+ Ingrediente</button>';
+  h+='</div>';
+
+  // Tempos amassadura
+  h+='<div class="card">';
+  h+='<div class="ct" style="color:'+(isInd?'var(--az)':'var(--pu)')+';">⏱️ Tempos Amassadura</div>';
+  h+='<div class="g2">';
+  h+='<div class="field"><label>1ª Velocidade (min)</label><input type="number" id="idr-t-lento" value="'+(prefTemps.amassLento||4)+'" min="1"/></div>';
+  h+='<div class="field"><label>2ª Velocidade (min)</label><input type="number" id="idr-t-rapido" value="'+(prefTemps.amassRapido||12)+'" min="1"/></div>';
+  h+='</div>';
+  h+='<div class="g2">';
+  h+='<div class="field"><label>Bulk (min)</label><input type="number" id="idr-t-bulk" value="'+(prefTemps.bulk||180)+'" min="0"/></div>';
+  h+='<div class="field"><label>Ferment. Final (min)</label><input type="number" id="idr-t-fer" value="'+(prefTemps.ferFinal||90)+'" min="0"/></div>';
+  h+='</div>';
+  h+='<div class="field"><label>Forno (min)</label><input type="number" id="idr-t-forno" value="'+(prefTemps.forno||20)+'" min="0"/></div>';
+  h+='</div>';
+
+  // Temperaturas
+  h+='<div class="card">';
+  h+='<div class="ct" style="color:'+(isInd?'var(--az)':'var(--pu)')+';">🌡️ Temperaturas</div>';
+  h+='<div class="g2">';
+  h+='<div class="field"><label>Farinha (°C)</label><input type="number" id="idr-tp-far" value="'+(prefTemps.tFarinha||'')+'" step="0.5" placeholder="—"/></div>';
+  h+='<div class="field"><label>Água (°C)</label><input type="number" id="idr-tp-agua" value="'+(prefTemps.tAgua||'')+'" step="0.5" placeholder="—"/></div>';
+  h+='<div class="field"><label>Massa (°C)</label><input type="number" id="idr-tp-massa" value="'+(prefTemps.tMassa||'')+'" step="0.5" placeholder="—"/></div>';
+  h+='<div class="field"><label>Forno (°C)</label><input type="number" id="idr-tp-forno" value="'+(prefTemps.tForno||'')+'" step="1" placeholder="—"/></div>';
+  h+='<div class="field"><label>Estufa (°C)</label><input type="number" id="idr-tp-estufa" value="'+(prefTemps.tEstufa||'')+'" step="0.5" placeholder="—"/></div>';
+  h+='</div>';
+  h+='</div>';
+
+  // Resultados
+  h+='<div class="card">';
+  h+='<div class="ct" style="color:'+(isInd?'var(--az)':'var(--pu)')+';">🍞 Produção</div>';
+  h+='<div class="g3">';
+  h+='<div class="field"><label>Nº Pães</label><input type="number" id="idr-npaes" value="'+(prefNPaes||'')+'" min="0" placeholder="—"/></div>';
+  h+='<div class="field"><label>Peso massa (g)</label><input type="number" id="idr-pmassa" value="'+(prefPesoMassa||'')+'" step="1" placeholder="—"/></div>';
+  h+='<div class="field"><label>Peso cozido (g)</label><input type="number" id="idr-pcozido" value="'+(prefPesoCozido||'')+'" step="1" placeholder="—"/></div>';
+  h+='</div>';
+  h+='</div>';
+
+  // Processo
+  h+='<div class="card">';
+  h+='<div class="ct" style="color:'+(isInd?'var(--az)':'var(--pu)')+';">📝 Descrição do Processo</div>';
+  h+='<div class="field"><textarea id="idr-processo" rows="5" style="border:2px solid var(--ci);border-radius:11px;padding:12px;font-family:DM Sans,sans-serif;font-size:14px;width:100%;resize:vertical;" placeholder="Descreve o processo, observações, ajustes...">'+prefProcesso+'</textarea></div>';
+  h+='</div>';
+
+  // Notas gerais
+  h+='<div class="card">';
+  h+='<div class="ct" style="color:'+(isInd?'var(--az)':'var(--pu)')+';">💬 Notas desta versão</div>';
+  h+='<div class="field"><input type="text" id="idr-notas" placeholder="Ex: ajustei hidratação, mudei bulk..."/></div>';
+  h+='</div>';
+
+  // Fotos
+  h+='<div class="card">';
+  h+='<div class="ct" style="color:'+(isInd?'var(--az)':'var(--pu)')+';">📷 Fotos de Lotes</div>';
+  h+='<div id="idr-fotos-preview" style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px;"></div>';
+  h+='<button class="btn bs bsm" onclick="idTirarFoto()">📷 Tirar/Escolher Foto</button>';
+  h+='<input type="file" id="idr-foto-input" accept="image/*" capture="environment" style="display:none;" onchange="idFotoSelected(this)"/>';
+  h+='</div>';
+
+  var btnColor=isInd?'class="btn bbl"':'class="btn bpu"';
+  if(canEdit())h+='<button '+btnColor+' onclick="idSalvarReceita()" style="margin-bottom:8px;">💾 Guardar v'+nextV+(isInd?' (Industrial)':' (Piloto)')+'</button>';
+  else h+='<div class="al alw" style="margin-bottom:8px;"><span class="aic">👁️</span><div>Modo leitura — apenas Admin e Supervisor podem guardar receitas.</div></div>';
+  h+='<button class="btn-back" onclick="'+(isInd?'idAbrirIndustrial':'idAbrirPiloto')+'(\''+pid+'\')">← Cancelar</button>';
+
+  el('idr-body').innerHTML=h;
+  window.scrollTo(0,0);
+}
+
+// Ajustar produção proporcionalmente
+function idAjustarProd(){
+  var base=parseFloat(el('adj-base').value)||1;
+  var alvo=parseFloat(el('adj-alvo').value)||1;
+  var factor=alvo/base;
+  var fl=el('adj-factor');
+  if(fl)fl.textContent=factor.toFixed(2)+'×';
+  // Atualizar quantidades nos ingredientes
+  var prefIng=(_idNewRecBase&&_idNewRecBase.recBase)?(_idNewRecBase.recBase.ingredientes||[]):[];
+  var list=el('idr-ing-list');
+  if(!list)return;
+  var divs=list.querySelectorAll('[id^="idr-ing-"]');
+  divs.forEach(function(d){
+    var idxStr=d.id.replace('idr-ing-','');
+    var qtyEl=el('ing-qty-'+idxStr);
+    var baseIg=prefIng[parseInt(idxStr)];
+    if(qtyEl&&baseIg){qtyEl.value=(parseFloat(baseIg.qty||0)*factor).toFixed(2);}
+  });
+}
+
+// Ingredient row with live autocomplete + ERP code bidirectional lookup
+function idIngRow(i, nome, qty, unit, lote, fotoLote, codErp){
+  var units=['g','kg','L','ml','un','%'];
+  var uOpts=units.map(function(u){return '<option value="'+u+'"'+(u===(unit||'g')?' selected':'')+'>'+u+'</option>';}).join('');
+  var fotoHtml=fotoLote
+    ? '<div id="ing-foto-prev-'+i+'" style="margin-top:6px;display:flex;align-items:center;gap:8px;">'+
+        '<img src="'+fotoLote+'" style="width:56px;height:56px;object-fit:cover;border-radius:8px;border:1.5px solid #c4b5fd;"/>'+
+        '<button onclick="ingRemFoto('+i+')" style="background:#fee2e2;border:none;border-radius:6px;padding:3px 8px;cursor:pointer;font-size:11px;color:var(--re);">✕ foto</button>'+
+      '</div>'
+    : '<div id="ing-foto-prev-'+i+'"></div>';
+  // Try to pre-fill ERP code from base if not provided
+  if(!codErp&&nome){
+    var base=ls('ac_ing_base')||[];
+    var found=base.find(function(b){return b.nome.toLowerCase()===nome.toLowerCase();});
+    if(found&&found.referencia)codErp=found.referencia;
+  }
+  return '<div id="idr-ing-'+i+'" style="background:var(--bg);border-radius:10px;padding:10px;margin-bottom:8px;">' +
+    '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">' +
+    '<span style="font-size:12px;font-weight:700;color:var(--ts);">Ingrediente '+(i+1)+'</span>' +
+    '<button onclick="idRemIng('+i+')" style="background:#fee2e2;border:none;border-radius:6px;padding:3px 8px;cursor:pointer;font-size:12px;color:var(--re);">✕</button>' +
+    '</div>' +
+    // Name + ERP side by side
+    '<div style="margin-bottom:8px;">' +
+      '<div class="field" style="position:relative;margin-bottom:6px;">' +
+        '<label>Ingrediente</label>' +
+        '<input type="text" id="ing-nome-'+i+'" value="'+(nome||'')+'" placeholder="Pesquisar..." autocomplete="off"' +
+          ' oninput=\"ingAC('+i+',this.value)\" onfocus=\"ingAC('+i+',this.value)\" onblur=\"setTimeout(function(){ingHideSug('+i+')},200)\" style=\"width:100%;\"/>' +
+        '<div id="ing-sug-'+i+'" style="display:none;position:absolute;top:100%;left:0;right:0;background:white;border:1.5px solid var(--ci);border-radius:10px;z-index:500;max-height:180px;overflow-y:auto;box-shadow:0 4px 16px rgba(0,0,0,.15);"></div>' +
+      '</div>' +
+      '<div class="field">' +
+        '<label>Cód. ERP</label>' +
+        '<input type="text" id="ing-erp-'+i+'" value="'+(codErp||'')+'" placeholder="MAT-001" autocomplete="off" style="font-family:monospace;font-size:13px;"' +
+          ' oninput="ingAC('+i+',this.value)" onblur="ingFillFromErp('+i+')"/>' +
+      '</div>' +
+    '</div>' +
+    '<div class="g2">' +
+    '<div class="field"><label>Quantidade</label><input type="number" id="ing-qty-'+i+'" value="'+qty+'" placeholder="0" step="0.001"/></div>' +
+    '<div class="field"><label>Unidade</label><select id="ing-unit-'+i+'">'+uOpts+'</select></div>' +
+    '</div>' +
+    '<div class="field"><label>Nº Lote</label>' +
+      '<div style="display:flex;gap:6px;">' +
+        '<input type="text" id="ing-lote-'+i+'" value="'+lote+'" placeholder="Nº lote" style="flex:1;min-width:0;"/>'+
+        '<button onclick="ingTirarFoto('+i+')" style="flex-shrink:0;padding:0 12px;background:#f5f3ff;border:1.5px solid #c4b5fd;border-radius:10px;cursor:pointer;font-size:18px;">📷</button>'+
+        '<input type="file" id="ing-foto-input-'+i+'" accept="image/*" capture="environment" style="display:none;" onchange="ingFotoSelected(this,'+i+')"/>'+
+      '</div>'+
+    '</div>' +
+    fotoHtml+
+    '</div>';
+}
+
+function ingAC(i, val){
+  var sug=document.getElementById('ing-sug-'+i);
+  if(!sug)return;
+  var base=ls('ac_ing_base')||[];
+  if(!val||val.length<1){sug.style.display='none';return;}
+  var matches=base.filter(function(b){return b.nome.toLowerCase().includes(val.toLowerCase());}).slice(0,10);
+  if(!matches.length){sug.style.display='none';return;}
+  sug.innerHTML=matches.map(function(b){
+    var hl=b.nome.replace(new RegExp('('+val.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','gi'),'<strong style="color:var(--az);">$1</strong>');
+    var cod=b.referencia?'<span style="font-size:10px;color:#1d4ed8;font-family:monospace;margin-left:6px;">'+b.referencia+'</span>':'';
+    return '<div onmousedown="event.preventDefault()" onclick="ingPickSug('+i+',\''+b.nome.replace(/\\/g,'\\\\').replace(/'/g,"\\'")+'\')" style="padding:10px 14px;cursor:pointer;border-bottom:1px solid var(--ci);font-size:13px;display:flex;align-items:center;justify-content:space-between;">'+hl+cod+'</div>';
+  }).join('');
+  sug.style.display='block';
+}
+
+function ingPickSug(i, nome){
+  var inp=document.getElementById('ing-nome-'+i);
+  var erp=document.getElementById('ing-erp-'+i);
+  if(inp)inp.value=nome;
+  // Auto-fill ERP code from base
+  if(erp){
+    var base=ls('ac_ing_base')||[];
+    var found=base.find(function(b){return b.nome.toLowerCase()===nome.toLowerCase();});
+    erp.value=(found&&found.referencia)?found.referencia:'';
+  }
+  ingHideSug(i);
+}
+
+function ingFillFromErp(i){
+  var erp=document.getElementById('ing-erp-'+i);
+  var nome=document.getElementById('ing-nome-'+i);
+  if(!erp||!nome||!erp.value.trim())return;
+  var base=ls('ac_ing_base')||[];
+  var found=base.find(function(b){return (b.referencia||'').toLowerCase()===erp.value.trim().toLowerCase();});
+  if(found&&!nome.value.trim()){nome.value=found.nome;}
+}
+
+function ingHideSug(i){
+  var sug=document.getElementById('ing-sug-'+i);
+  if(sug)sug.style.display='none';
+}
+
+
+
+function ingTirarFoto(i){
+  var inp=el('ing-foto-input-'+i);
+  if(inp)inp.click();
+}
+
+var _ingFotos={};
+function ingFotoSelected(input,i){
+  var file=input.files[0];
+  if(!file)return;
+  var reader=new FileReader();
+  reader.onload=function(e){
+    _ingFotos[i]=e.target.result;
+    var prev=el('ing-foto-prev-'+i);
+    if(prev)prev.innerHTML=
+      '<div style="margin-top:6px;display:flex;align-items:center;gap:8px;">'+
+      '<img src="'+e.target.result+'" style="width:56px;height:56px;object-fit:cover;border-radius:8px;border:1.5px solid #c4b5fd;"/>'+
+      '<button onclick="ingRemFoto('+i+')" style="background:#fee2e2;border:none;border-radius:6px;padding:3px 8px;cursor:pointer;font-size:11px;color:var(--re);">✕ foto</button>'+
+      '</div>';
+  };
+  reader.readAsDataURL(file);
+  input.value='';
+}
+
+function ingRemFoto(i){
+  delete _ingFotos[i];
+  var prev=el('ing-foto-prev-'+i);
+  if(prev)prev.innerHTML='';
+}
+
+var _idIngCount=1;
+function idAddIng(){
+  var list=el('idr-ing-list');
+  if(!list)return;
+  var divs=list.querySelectorAll('[id^="idr-ing-"]');
+  var idx=divs.length;
+  _idIngCount=idx+1;
+  var div=document.createElement('div');
+  div.innerHTML=idIngRow(idx,'','','g','','');
+  list.appendChild(div.firstChild);
+}
+
+function idRemIng(i){
+  var d=el('idr-ing-'+i);
+  if(d)d.remove();
+}
+
+function idTirarFoto(){
+  var inp=el('idr-foto-input');
+  if(inp)inp.click();
+}
+
+var _idFotos=[];
+function idFotoSelected(input){
+  var file=input.files[0];
+  if(!file)return;
+  var reader=new FileReader();
+  reader.onload=function(e){
+    _idFotos.push(e.target.result);
+    idUpdateFotosPreview();
+  };
+  reader.readAsDataURL(file);
+  input.value='';
+}
+
+function idUpdateFotosPreview(){
+  var prev=el('idr-fotos-preview');
+  if(!prev)return;
+  var h='';
+  _idFotos.forEach(function(f,i){
+    h+='<div style="position:relative;">';
+    h+='<img src="'+f+'" style="width:72px;height:72px;object-fit:cover;border-radius:8px;border:1.5px solid #e9d5ff;"/>';
+    h+='<button onclick="idRemFoto('+i+')" style="position:absolute;top:-4px;right:-4px;background:var(--re);border:none;border-radius:50%;width:18px;height:18px;color:#fff;font-size:10px;cursor:pointer;display:flex;align-items:center;justify-content:center;">✕</button>';
+    h+='</div>';
+  });
+  prev.innerHTML=h;
+}
+
+function idRemFoto(i){
+  _idFotos.splice(i,1);
+  idUpdateFotosPreview();
+}
+
+function idSalvarReceita(){if(!canEdit()){alert('Apenas Admin e Supervisor podem guardar receitas.');return;}
+  var pid=_idCurProjId;
+  var isInd=_idRecMode==='industrial';
+  ID_PROJ=ls('ac_id_proj')||[];
+  var p=ID_PROJ.find(function(x){return x.id===pid;});
+  if(!p)return;
+
+  // Collect ingredients
+  var list=el('idr-ing-list');
+  var ingDivs=list?list.querySelectorAll('[id^="idr-ing-"]'):[];
+  var ings=[];
+  ingDivs.forEach(function(d){
+    var idxStr=d.id.replace('idr-ing-','');
+    var nome=el('ing-nome-'+idxStr);
+    var qty=el('ing-qty-'+idxStr);
+    var unit=el('ing-unit-'+idxStr);
+    var lote=el('ing-lote-'+idxStr);
+    if(nome&&nome.value.trim()){
+      ings.push({nome:nome.value.trim(),qty:qty?num(qty.value,0):0,unit:unit?unit.value:'g',lote:lote?lote.value.trim():'',fotoLote:_ingFotos[parseInt(idxStr)]||''});
+    }
+  });
+
+  function gv(id){var e=el(id);return e?e.value:'';}
+
+  var recs=isInd?(p.receitasInd||[]):(p.receitas||[]);
+  var rec={
+    id:'rec'+Date.now(),
+    versao:recs.length+1,
+    data:Date.now(),
+    operador:CUR?CUR.nome:'—',
+    notas:gv('idr-notas'),
+    ingredientes:ings,
+    temps:{
+      amassLento:num(gv('idr-t-lento'),0)||null,
+      amassRapido:num(gv('idr-t-rapido'),0)||null,
+      bulk:num(gv('idr-t-bulk'),0)||null,
+      ferFinal:num(gv('idr-t-fer'),0)||null,
+      forno:num(gv('idr-t-forno'),0)||null,
+      tFarinha:gv('idr-tp-far')!==''?num(gv('idr-tp-far'),null):null,
+      tAgua:gv('idr-tp-agua')!==''?num(gv('idr-tp-agua'),null):null,
+      tMassa:gv('idr-tp-massa')!==''?num(gv('idr-tp-massa'),null):null,
+      tForno:gv('idr-tp-forno')!==''?num(gv('idr-tp-forno'),null):null,
+      tEstufa:gv('idr-tp-estufa')!==''?num(gv('idr-tp-estufa'),null):null,
+    },
+    nPaes:num(gv('idr-npaes'),0)||null,
+    pesoMassa:num(gv('idr-pmassa'),0)||null,
+    pesoCozido:num(gv('idr-pcozido'),0)||null,
+    processo:gv('idr-processo'),
+    fotos:_idFotos.slice(),
+    fechada:false
+  };
+
+  if(isInd){if(!p.receitasInd)p.receitasInd=[];p.receitasInd.push(rec);}
+  else{if(!p.receitas)p.receitas=[];p.receitas.push(rec);}
+  sv('ac_id_proj',ID_PROJ);
+  _idFotos=[];
+  _ingFotos={};
+  alert('Receita v'+rec.versao+(isInd?' Industrial':' Piloto')+' guardada!');
+  if(isInd)idAbrirIndustrial(pid);else idAbrirPiloto(pid);
+}
+
+function idEditarReceita(pid, rid, modo){
+  idPinRequest('PIN do Admin para editar receita', function(){
+    _idRecMode=modo||'piloto';
+    ID_PROJ=ls('ac_id_proj')||[];
+    var p=ID_PROJ.find(function(x){return x.id===pid;});
+    if(!p)return;
+    var recs=_idRecMode==='industrial'?(p.receitasInd||[]):(p.receitas||[]);
+    var r=recs.find(function(x){return x.id===rid;});
+    if(!r)return;
+    _idCurProjId=pid;
+    _idEditRecId=rid;
+    _idNewRecBase={copy:'tudo',recBase:r};
+    idOpenRecFormEdit(pid,r);
+  });
+}
+
+var _idEditRecId=null;
+
+function idOpenRecFormEdit(pid, r){
+  var p=ID_PROJ.find(function(x){return x.id===pid;});
+  if(!p)return;
+  var isInd=_idRecMode==='industrial';
+  document.querySelectorAll('.scr').forEach(function(s){s.classList.remove('on');});
+  el('s-id-receita').classList.add('on');
+  el('idr-title').textContent='Editar v'+r.versao+' — '+p.nome+(isInd?' (Industrial)':' (Piloto)');
+  window.scrollTo(0,0);
+  _idFotos=(r.fotos||[]).slice();
+  _ingFotos={};
+  var col=isInd?'var(--az)':'var(--pu)';
+
+  var h='';
+  h+='<div class="al alw" style="margin-bottom:12px;"><span class="aic">✏️</span><div><strong>A editar v'+r.versao+'</strong> — as alterações sobrescrevem esta versão.</div></div>';
+
+  h+='<div class="card">';
+  h+='<div class="ct" style="color:'+col+';">'+(isInd?'🏭':'🧪')+' Ingredientes</div>';
+  if(canEdit()){var importModeE=isInd?'industrial':'piloto';h+='<div style="margin-bottom:10px;"><div onclick="idSetImportMode(this.dataset.mode)" data-mode="'+importModeE+'"><label for="id-rec-edit-imp" class="btn bgh bsm" style="cursor:pointer;">📥 Importar do Excel</label><input type="file" id="id-rec-edit-imp" accept=".xlsx,.xls" style="display:none;" onchange="idImportExcelParsed(this)"/></div></div>';}
+  h+='<div id="idr-ing-list">';
+  (r.ingredientes&&r.ingredientes.length>0?r.ingredientes:[{nome:'',qty:'',unit:'g',lote:'',fotoLote:''}]).forEach(function(ig,i){
+    h+=idIngRow(i,ig.nome,ig.qty,ig.unit||'g',ig.lote,ig.fotoLote||'');
+  });
+  h+='</div>';
+  if(canEdit())h+='<button class="btn bs bsm" onclick="idAddIng()" style="margin-top:6px;">+ Ingrediente</button>';
+  h+='</div>';
+
+  var tt=r.temps||{};
+  h+='<div class="card"><div class="ct" style="color:'+col+';">⏱️ Tempos Amassadura</div><div class="g2">';
+  h+='<div class="field"><label>1ª Velocidade (min)</label><input type="number" id="idr-t-lento" value="'+(tt.amassLento||4)+'" min="1"/></div>';
+  h+='<div class="field"><label>2ª Velocidade (min)</label><input type="number" id="idr-t-rapido" value="'+(tt.amassRapido||12)+'" min="1"/></div>';
+  h+='</div><div class="g2">';
+  h+='<div class="field"><label>Bulk (min)</label><input type="number" id="idr-t-bulk" value="'+(tt.bulk||180)+'" min="0"/></div>';
+  h+='<div class="field"><label>Ferment. Final (min)</label><input type="number" id="idr-t-fer" value="'+(tt.ferFinal||90)+'" min="0"/></div>';
+  h+='</div><div class="field"><label>Forno (min)</label><input type="number" id="idr-t-forno" value="'+(tt.forno||20)+'" min="0"/></div></div>';
+
+  h+='<div class="card"><div class="ct" style="color:'+col+';">🌡️ Temperaturas</div><div class="g2">';
+  h+='<div class="field"><label>Farinha (°C)</label><input type="number" id="idr-tp-far" value="'+(tt.tFarinha||'')+'" step="0.5" placeholder="—"/></div>';
+  h+='<div class="field"><label>Água (°C)</label><input type="number" id="idr-tp-agua" value="'+(tt.tAgua||'')+'" step="0.5" placeholder="—"/></div>';
+  h+='<div class="field"><label>Massa (°C)</label><input type="number" id="idr-tp-massa" value="'+(tt.tMassa||'')+'" step="0.5" placeholder="—"/></div>';
+  h+='<div class="field"><label>Forno (°C)</label><input type="number" id="idr-tp-forno" value="'+(tt.tForno||'')+'" step="1" placeholder="—"/></div>';
+  h+='<div class="field"><label>Estufa (°C)</label><input type="number" id="idr-tp-estufa" value="'+(tt.tEstufa||'')+'" step="0.5" placeholder="—"/></div>';
+  h+='</div></div>';
+
+  h+='<div class="card"><div class="ct" style="color:'+col+';">🍞 Produção</div><div class="g3">';
+  h+='<div class="field"><label>Nº Pães</label><input type="number" id="idr-npaes" value="'+(r.nPaes||'')+'" min="0" placeholder="—"/></div>';
+  h+='<div class="field"><label>Peso massa (g)</label><input type="number" id="idr-pmassa" value="'+(r.pesoMassa||'')+'" step="1" placeholder="—"/></div>';
+  h+='<div class="field"><label>Peso cozido (g)</label><input type="number" id="idr-pcozido" value="'+(r.pesoCozido||'')+'" step="1" placeholder="—"/></div>';
+  h+='</div></div>';
+
+  h+='<div class="card"><div class="ct" style="color:'+col+';">📝 Descrição do Processo</div>';
+  h+='<div class="field"><textarea id="idr-processo" rows="5" style="border:2px solid var(--ci);border-radius:11px;padding:12px;font-family:DM Sans,sans-serif;font-size:14px;width:100%;resize:vertical;" placeholder="Descreve o processo...">'+(r.processo||'')+'</textarea></div></div>';
+
+  h+='<div class="card"><div class="ct" style="color:'+col+';">💬 Notas desta versão</div>';
+  h+='<div class="field"><input type="text" id="idr-notas" value="'+(r.notas||'')+'" placeholder="Ex: ajustei hidratação..."/></div></div>';
+
+  h+='<div class="card"><div class="ct" style="color:'+col+';">📷 Fotos de Lotes</div>';
+  h+='<div id="idr-fotos-preview" style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px;"></div>';
+  h+='<button class="btn bs bsm" onclick="idTirarFoto()">📷 Tirar/Escolher Foto</button>';
+  h+='<input type="file" id="idr-foto-input" accept="image/*" capture="environment" style="display:none;" onchange="idFotoSelected(this)"/></div>';
+
+  var btnClass=isInd?'bbl':'bpu';
+  h+='<button class="btn '+btnClass+'" onclick="idEscolherVersao(\''+pid+'\',\''+r.id+'\')" style="margin-bottom:8px;">💾 Guardar edição v'+r.versao+(isInd?' (Industrial)':' (Piloto)')+'</button>';
+  h+='<button class="btn-back" onclick="'+(isInd?'idAbrirIndustrial':'idAbrirPiloto')+'(\''+pid+'\')">← Cancelar</button>';
+
+  el('idr-body').innerHTML=h;
+  idUpdateFotosPreview();
+  window.scrollTo(0,0);
+}
+
+function idGuardarEdicao(pid, rid, novaVersao){
+  var isInd=_idRecMode==='industrial';
+  ID_PROJ=ls('ac_id_proj')||[];
+  var p=ID_PROJ.find(function(x){return x.id===pid;});
+  if(!p)return;
+  var recs=isInd?(p.receitasInd||[]):(p.receitas||[]);
+  var rIdx=recs.findIndex(function(x){return x.id===rid;});
+  if(rIdx<0)return;
+  var r=recs[rIdx];
+  // Save current to history before overwriting
+  var hist=r.historico||[];
+  hist.unshift({versao:r.versao,data:r.data,operador:r.operador,ingredientes:r.ingredientes,temps:r.temps,nPaes:r.nPaes,pesoMassa:r.pesoMassa,pesoCozido:r.pesoCozido,processo:r.processo,notas:r.notas});
+  if(hist.length>10)hist=hist.slice(0,10);
+  var newVersao=novaVersao?(r.versao+1):r.versao;
+
+  var list=el('idr-ing-list');
+  var ingDivs=list?list.querySelectorAll('[id^="idr-ing-"]'):[];
+  var ings=[];
+  ingDivs.forEach(function(d){
+    var idxStr=d.id.replace('idr-ing-','');
+    var nome=el('ing-nome-'+idxStr);var qty=el('ing-qty-'+idxStr);
+    var unit=el('ing-unit-'+idxStr);var lote=el('ing-lote-'+idxStr);
+    if(nome&&nome.value.trim()){
+      ings.push({nome:nome.value.trim(),qty:qty?num(qty.value,0):0,unit:unit?unit.value:'g',lote:lote?lote.value.trim():'',fotoLote:_ingFotos[parseInt(idxStr)]||r.ingredientes&&r.ingredientes[parseInt(idxStr)]&&r.ingredientes[parseInt(idxStr)].fotoLote||''});
+    }
+  });
+  function gv(id){var e=el(id);return e?e.value:'';}
+  r.ingredientes=ings;
+  r.notas=gv('idr-notas');
+  r.processo=gv('idr-processo');
+  r.nPaes=num(gv('idr-npaes'),0)||null;
+  r.pesoMassa=num(gv('idr-pmassa'),0)||null;
+  r.pesoCozido=num(gv('idr-pcozido'),0)||null;
+  r.temps={
+    amassLento:num(gv('idr-t-lento'),0)||null,amassRapido:num(gv('idr-t-rapido'),0)||null,
+    bulk:num(gv('idr-t-bulk'),0)||null,ferFinal:num(gv('idr-t-fer'),0)||null,
+    forno:num(gv('idr-t-forno'),0)||null,
+    tFarinha:gv('idr-tp-far')!==''?num(gv('idr-tp-far'),null):null,
+    tAgua:gv('idr-tp-agua')!==''?num(gv('idr-tp-agua'),null):null,
+    tMassa:gv('idr-tp-massa')!==''?num(gv('idr-tp-massa'),null):null,
+    tForno:gv('idr-tp-forno')!==''?num(gv('idr-tp-forno'),null):null,
+    tEstufa:gv('idr-tp-estufa')!==''?num(gv('idr-tp-estufa'),null):null,
+  };
+  // Version control
+  var hist3=r.historico||[];
+  hist3.unshift({versao:r.versao,data:r.data||Date.now(),operador:r.operador||'—',ingredientes:(r.ingredientes||[]).map(function(x){return Object.assign({},x);}),temps:Object.assign({},r.temps),nPaes:r.nPaes,pesoMassa:r.pesoMassa,pesoCozido:r.pesoCozido,processo:r.processo,notas:r.notas});
+  if(hist3.length>10)hist3=hist3.slice(0,10);
+  r.versao=novaVersao?(r.versao+1):(r.versao||1);
+  r.historico=hist3;
+  r.fotos=_idFotos.slice();
+  r.editadoEm=Date.now();
+  r.editadoPor=CUR?CUR.nome:'Admin';logAudit('I&D',(novaVersao?'Nova versão':'Atualizou')+' receita v'+r.versao,r.nome||'');
+  recs[rIdx]=r;
+  if(isInd)p.receitasInd=recs;else p.receitas=recs;
+  sv('ac_id_proj',ID_PROJ);
+  _idFotos=[];_ingFotos={};
+  alert('v'+r.versao+' actualizada!');
+  if(isInd)idAbrirIndustrial(pid);else idAbrirPiloto(pid);
+}
+
+function idViewFoto(pid,rid,fi,modo){
+  ID_PROJ=ls('ac_id_proj')||[];
+  var p=ID_PROJ.find(function(x){return x.id===pid;});
+  if(!p)return;
+  var recs=modo==='industrial'?(p.receitasInd||[]):(p.receitas||[]);
+  var r=recs.find(function(x){return x.id===rid;});
+  if(!r||!r.fotos||!r.fotos[fi])return;
+  var w=window.open('','_blank');
+  if(w){w.document.write('<img src="'+r.fotos[fi]+'" style="max-width:100%;max-height:100vh;display:block;margin:auto;"/>');w.document.close();}
+}
+
+function idViewImg(src){
+  var w=window.open('','_blank');
+  if(w){w.document.write('<html><body style="margin:0;background:#000;display:flex;align-items:center;justify-content:center;min-height:100vh;"><img src="'+src+'" style="max-width:100%;max-height:100vh;object-fit:contain;"/></body></html>');w.document.close();}
+}
+
+function idExportProj(pid, modo, tipo, formato){
+  ID_PROJ=ls('ac_id_proj')||[];
+  var p=ID_PROJ.find(function(x){return x.id===pid;});
+  if(!p)return;
+
+  var isInd=(tipo==='industrial');
+  var recs=isInd?(p.receitasInd||[]):(p.receitas||[]);
+  var toExport=[];
+  if(modo==='todas') toExport=recs.slice();
+  else if(modo==='fechado') toExport=recs.length>0?[recs[recs.length-1]]:[];
+  else {
+    var vn=parseInt(modo.replace('v',''));
+    toExport=recs.filter(function(r){return r.versao===vn;});
+  }
+
+  if(toExport.length===0){alert('Sem receitas para exportar.');return;}
+  if(formato==='excel'){idExportProjExcel(pid,modo,tipo);return;}
+  if(formato==='word'){idExportProjWord(pid,modo,tipo,toExport);return;}
+
+  var css='body{font-family:Arial,sans-serif;font-size:12px;color:#2d1a00;margin:24px;}'+
+    'h1{color:#3d1a00;border-bottom:3px solid #c45c00;padding-bottom:8px;margin-bottom:4px;}'+
+    'h2{color:#7c3aed;margin:24px 0 6px;border-left:4px solid #c4b5fd;padding-left:10px;}'+
+    'h3{color:#7a3500;margin:14px 0 4px;font-size:12px;text-transform:uppercase;letter-spacing:.07em;}'+
+    'table{border-collapse:collapse;width:100%;margin-bottom:10px;}'+
+    'td,th{border:1px solid #e5e7eb;padding:6px 9px;text-align:left;}'+
+    'th{background:#f5f3ff;font-size:10px;text-transform:uppercase;letter-spacing:.07em;}'+
+    '.badge{display:inline-block;padding:2px 8px;border-radius:20px;font-size:10px;font-weight:700;margin:2px;}'+
+    '.b-pu{background:#f5f3ff;color:#7c3aed;border:1px solid #c4b5fd;}'+
+    '.b-or{background:#fff7ed;color:#c45c00;border:1px solid #fed7aa;}'+
+    '.b-gr{background:#f0fdf4;color:#15803d;border:1px solid #86efac;}'+
+    '.processo{background:#f9f0e6;border-left:3px solid #c45c00;padding:10px 12px;border-radius:6px;line-height:1.7;white-space:pre-wrap;}'+
+    '.foto-grid{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;}'+
+    '.foto-grid img{width:90px;height:90px;object-fit:cover;border-radius:8px;border:1.5px solid #e9d5ff;}'+
+    '.ing-foto{width:44px;height:44px;object-fit:cover;border-radius:6px;vertical-align:middle;}'+
+    '@media print{body{margin:10px;}.no-print{display:none;}}';
+
+  var html='<!DOCTYPE html><html><head><meta charset="UTF-8"/><style>'+css+'</style></head><body>';
+  html+='<div class="no-print" style="margin-bottom:16px;"><button onclick="window.print()" style="padding:8px 18px;background:#7c3aed;color:#fff;border:none;border-radius:8px;cursor:pointer;font-size:14px;">🖨️ Imprimir / PDF</button></div>';
+  var tipoLabel=isInd?'🏭 Industrial':'🧪 Piloto';
+  html+='<h1>🔬 '+p.nome+'</h1>';
+  html+='<p style="font-size:11px;color:#666;">'+tipoLabel+' · Projeto I&amp;D · '+(p.fechado?'🔒 Fechado':'Em curso')+' · Gerado: '+new Date().toLocaleString('pt-PT')+'</p>';
+  if(modo==='fechado') html+='<p style="background:#f0fdf4;border:1px solid #86efac;border-radius:6px;padding:8px 12px;font-weight:700;color:#15803d;">📋 Relatório Final — Receita de Referência (versão mais recente)</p>';
+
+  toExport.forEach(function(r){
+    html+='<h2>Versão '+r.versao+' <span style="font-size:11px;font-weight:400;color:#666;">· '+new Date(r.data).toLocaleDateString('pt-PT',{day:'2-digit',month:'long',year:'numeric'})+' · '+r.operador+'</span></h2>';
+    if(r.notas) html+='<p style="font-style:italic;color:#7c3aed;margin-bottom:10px;">💬 '+r.notas+'</p>';
+
+    // Ingredientes
+    if(r.ingredientes&&r.ingredientes.length>0){
+      html+='<h3>🧪 Ingredientes</h3>';
+      var ingBase=ls('ac_ing_base')||[];
+      html+='<table><thead><tr><th>Cód. ERP</th><th>Ingrediente</th><th>Quantidade</th><th>Lote</th></tr></thead><tbody>';
+      r.ingredientes.forEach(function(ig){
+        var baseIg=ingBase.find(function(b){return b.nome.toLowerCase()===ig.nome.toLowerCase();});
+        var codErp=baseIg&&baseIg.referencia?baseIg.referencia:'-';
+        html+='<tr>';
+        html+='<td style="font-weight:600;">'+ig.nome+'</td>';
+        html+='<td>'+ig.qty+(ig.unit||'')+'</td>';
+        html+='<td>'+(ig.lote||'—')+'</td>';
+        html+='</tr>';
+      });
+      html+='</tbody></table>';
+
+      // Fotos de lotes — secção separada, bem visível
+      var ingComFoto=r.ingredientes.filter(function(ig){return ig.fotoLote;});
+      if(ingComFoto.length>0){
+        html+='<h3>📷 Fotos dos Lotes</h3>';
+        html+='<div style="display:flex;flex-wrap:wrap;gap:16px;margin-bottom:12px;">';
+        ingComFoto.forEach(function(ig){
+          html+='<div style="text-align:center;">';
+          html+='<img src="'+ig.fotoLote+'" style="width:120px;height:120px;object-fit:cover;border-radius:10px;border:2px solid #c4b5fd;display:block;margin-bottom:4px;"/>';
+          html+='<div style="font-size:11px;font-weight:700;color:#7c3aed;">'+ig.nome+'</div>';
+          if(ig.lote) html+='<div style="font-size:10px;color:#666;">Lote: '+ig.lote+'</div>';
+          html+='</div>';
+        });
+        html+='</div>';
+      }
+    }
+
+    // Tempos
+    var tt=r.temps||{};
+    var hasTempos=tt.amassLento||tt.amassRapido||tt.bulk||tt.ferFinal||tt.forno;
+    if(hasTempos){
+      html+='<h3>⏱️ Tempos</h3>';
+      html+='<p>';
+      if(tt.amassLento)html+='<span class="badge b-pu">1ªV: '+tt.amassLento+'min</span>';
+      if(tt.amassRapido)html+='<span class="badge b-pu">2ªV: '+tt.amassRapido+'min</span>';
+      if(tt.bulk)html+='<span class="badge b-pu">Bulk: '+tt.bulk+'min</span>';
+      if(tt.ferFinal)html+='<span class="badge b-pu">Baneton: '+tt.ferFinal+'min</span>';
+      if(tt.forno)html+='<span class="badge b-pu">Forno: '+tt.forno+'min</span>';
+      html+='</p>';
+    }
+
+    // Temperaturas
+    var hasTemps=tt.tFarinha||tt.tAgua||tt.tMassa||tt.tForno||tt.tEstufa;
+    if(hasTemps){
+      html+='<h3>🌡️ Temperaturas</h3>';
+      html+='<p>';
+      if(tt.tFarinha!=null)html+='<span class="badge b-or">🌾 Farinha: '+tt.tFarinha+'°C</span>';
+      if(tt.tAgua!=null)html+='<span class="badge b-or">💧 Água: '+tt.tAgua+'°C</span>';
+      if(tt.tMassa!=null)html+='<span class="badge b-or">🥣 Massa: '+tt.tMassa+'°C</span>';
+      if(tt.tForno!=null)html+='<span class="badge b-or">🔥 Forno: '+tt.tForno+'°C</span>';
+      if(tt.tEstufa!=null)html+='<span class="badge b-or">🌡️ Estufa: '+tt.tEstufa+'°C</span>';
+      html+='</p>';
+    }
+
+    // Resultados
+    if(r.nPaes||r.pesoMassa||r.pesoCozido){
+      html+='<h3>🍞 Resultados</h3>';
+      html+='<p>';
+      if(r.nPaes)html+='<span class="badge b-gr">'+r.nPaes+' pães</span>';
+      if(r.pesoMassa)html+='<span class="badge b-gr">Massa crua: '+r.pesoMassa+'g</span>';
+      if(r.pesoCozido)html+='<span class="badge b-gr">Cozido: '+r.pesoCozido+'g</span>';
+      html+='</p>';
+    }
+
+    // Processo
+    if(r.processo){
+      html+='<h3>📝 Processo</h3>';
+      html+='<div class="processo">'+r.processo.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')+'</div>';
+    }
+
+    // Fotos gerais
+    if(r.fotos&&r.fotos.length>0){
+      html+='<h3>📷 Fotos</h3>';
+      html+='<div class="foto-grid">';
+      r.fotos.forEach(function(f){html+='<img src="'+f+'"/>';});
+      html+='</div>';
+    }
+    html+='<hr style="border:none;border-top:1.5px solid #e9d5ff;margin:20px 0;"/>';
+  });
+
+  html+='</body></html>';
+  var w=window.open('','_blank');
+  if(w){w.document.write(html);w.document.close();}
+  else alert('Popup bloqueado. Permite popups para exportar.');
+}
+
+
+function startClock(){
+  if(_ckid)clearInterval(_ckid);
+  _ckid=setInterval(function(){
+    var now=new Date();
+    var t=now.toLocaleTimeString('pt-PT',{hour:'2-digit',minute:'2-digit',second:'2-digit'});
+    var d=now.toLocaleDateString('pt-PT',{weekday:'short',day:'2-digit',month:'short'});
+    ['clk','clk-prod','clk-p','clk-f','clk-a','clk-e','clk-mp','clk-r','clk-id-proj','clk-ddt'].forEach(function(id){var e=el(id);if(e)e.textContent=t;});
+    var cd=el('cld');if(cd)cd.textContent=d;
+  },1000);
+}
+function stopTick(){_tids.forEach(function(id){clearInterval(id);});_tids=[];}
+
+
+// ═══════════════════════════════════════════
+// EXPORTAÇÃO
+// ═══════════════════════════════════════════
+function renderExport(){
+  var ep=el('export-preview');if(ep)ep.style.display='none';
+}
+function _xlsxExport(rows,sheetName,fileName){
+  try{
+    var wb=XLSX.utils.book_new();
+    var ws=XLSX.utils.json_to_sheet(rows);
+    XLSX.utils.book_append_sheet(wb,ws,sheetName);
+    XLSX.writeFile(wb,fileName+'.xlsx');
+    logAudit('Exportação','Excel',fileName);
+  }catch(e){alert('Erro ao exportar: '+e.message);}
+}
+function exportExcel(tipo){
+  var rows=[],sheetName='',fileName='artisan_'+tipo;
+  if(false){
+  } else if(tipo==='ingredientes'){
+    sheetName='Ingredientes';
+    var base=ls('ac_ing_base')||[];
+    base.forEach(function(ig){rows.push({'Nome':ig.nome,'Unidade':ig.unit||'','Preço €/kg':ig.preco||0});});
+    if(!rows.length){alert('Base de ingredientes vazia.');return;}
+  } else if(tipo==='id'){
+    sheetName='I&D Projetos';
+    var ID_PROJ_NOW=ls('ac_id_proj')||[];
+    ID_PROJ_NOW.forEach(function(p){
+      var nRec=(p.receitas?p.receitas.length:0)+(p.receitasInd?p.receitasInd.length:0);
+      rows.push({'Projeto':p.nome||'','Estado':p.fechado?'Fechado':'Em curso','Criado':new Date(p.criado||Date.now()).toLocaleDateString('pt-PT'),'Receitas':nRec,'Editado por':p.editadoPor||''});
+    });
+    if(!rows.length){alert('Sem projetos I&D.');return;}
+  }
+  _xlsxExport(rows,sheetName,fileName);
+}
+function printExport(tipo){
+  logAudit('Exportação','Impressão',tipo);
+  window.print();
+}
+
+// ═══════════════════════════════════════════
+// IMPORTAÇÃO EXCEL
+// ═══════════════════════════════════════════
+function importIngredientesExcel(input){
+  var file=input.files[0];if(!file)return;
+  var reader=new FileReader();
+  reader.onload=function(e){
+    try{
+      var data=new Uint8Array(e.target.result);
+      var wb=XLSX.read(data,{type:'array'});
+      var ws=wb.Sheets[wb.SheetNames[0]];
+      var rows=XLSX.utils.sheet_to_json(ws,{header:1,defval:''});
+      var base=ls('ac_ing_base')||[];
+      var added=0,skipped=0;
+      rows.forEach(function(row){
+        // Try to find name + price columns
+        var nome='';var preco=0;
+        // Pattern: col0 or col1 = name, next numeric = price
+        for(var i=0;i<row.length;i++){
+          var v=String(row[i]||'').trim();
+          if(v.length>1&&isNaN(v)&&!v.match(/^[€%]/)){
+            var nextNum=parseFloat(row[i+1])||parseFloat(row[i+2])||0;
+            if(nextNum>0&&nextNum<1000){nome=v;preco=nextNum;break;}
+          }
+        }
+        if(!nome||nome.length<2)return;
+        if(nome.match(/total|n\.?º|procedimento|custo|embalagem|peso|farinha|ingrediente|nome/i))return;
+        var exists=base.find(function(b){return b.nome.toLowerCase()===nome.toLowerCase();});
+        if(!exists){base.push({id:'ing'+Date.now()+added,nome:nome,unit:'g',preco:preco,criado:Date.now()});added++;}
+        else skipped++;
+      });
+      sv('ac_ing_base',base);
+      alert('✅ Importação completa!\n'+added+' ingredientes adicionados\n'+skipped+' já existiam');
+      logAudit('Importação','Excel Ingredientes',added+' adicionados');
+    }catch(err){alert('Erro: '+err.message);}
+    input.value='';
+  };
+  reader.readAsArrayBuffer(file);
+}
+function importReceitasExcel(input){
+  var file=input.files[0];if(!file)return;
+  var reader=new FileReader();
+  reader.onload=function(e){
+    try{
+      var data=new Uint8Array(e.target.result);
+      var wb=XLSX.read(data,{type:'array'});
+      var base=ls('ac_ing_base')||[];
+      var totalIng=0,totalSheets=0;
+      wb.SheetNames.forEach(function(sheetName){
+        if(sheetName.trim()==='€€')return;
+        var ws=wb.Sheets[sheetName];
+        var rows=XLSX.utils.sheet_to_json(ws,{header:1,defval:''});
+        rows.forEach(function(row){
+          for(var i=0;i<row.length;i++){
+            var v=String(row[i]||'').trim();
+            if(v.length>1&&isNaN(v)&&!v.match(/total|n\.?º|procedimento|custo|embalagem|peso|receita|instru|prepara|versão|data/i)){
+              var exists=base.find(function(b){return b.nome.toLowerCase()===v.toLowerCase();});
+              if(!exists){base.push({id:'ing'+Date.now()+totalIng,nome:v,unit:'g',preco:0,criado:Date.now()});totalIng++;}
+              break;
+            }
+          }
+        });
+        totalSheets++;
+      });
+      sv('ac_ing_base',base);
+      alert('✅ Processadas '+totalSheets+' folhas!\n'+totalIng+' ingredientes novos adicionados à base.');
+      logAudit('Importação','Excel Receitas',totalSheets+' folhas · '+totalIng+' ingredientes');
+    }catch(err){alert('Erro: '+err.message);}
+    input.value='';
+  };
+  reader.readAsArrayBuffer(file);
+}
+
+// ═══════════════════════════════════════════
+
+// ═══════════════════════════════════════════
+// IMPORTAR RECEITA DE EXCEL → PROJETO I&D
+// Cada folha = 1 projeto separado
+// ═══════════════════════════════════════════
+function idImportarExcel(input){
+  if(!canEdit()){alert('Apenas Admin e Supervisor podem importar receitas.');input.value='';return;}
+  var file=input.files[0];
+  if(!file)return;
+
+  var reader=new FileReader();
+  reader.onload=function(e){
+    try{
+      var data=new Uint8Array(e.target.result);
+      var wb=XLSX.read(data,{type:'array'});
+      var base=ls('ac_ing_base')||[];
+      var ID_PROJ_NOW=ls('ac_id_proj')||[];
+      var projetosCreados=0;
+      var ingNovos=0;
+
+      wb.SheetNames.forEach(function(sheetName){
+        // Skip price sheet
+        var sn=sheetName.trim();
+        if(sn==='\u20ac\u20ac'||sn==='')return;
+
+        var ws=wb.Sheets[sheetName];
+        if(!ws)return;
+        var rows=XLSX.utils.sheet_to_json(ws,{header:1,defval:null});
+
+        // --- Find header row and column positions ---
+        var pilotoIdx=-1, industrialIdx=-1, headerRowIdx=-1;
+        var nomeReceita=sn; // default to sheet name
+
+        for(var ri=0;ri<rows.length&&ri<15;ri++){
+          var row=rows[ri];
+          if(!row)continue;
+          // Find recipe name in first 15 rows
+          for(var ci=0;ci<row.length;ci++){
+            var v=row[ci];
+            if(v&&String(v).match(/^receita\s*:/i)){
+              var next=row[ci+1];
+              if(next&&String(next).trim().length>2)
+                nomeReceita=String(next).trim();
+            }
+            // Find column headers
+            if(v&&String(v).trim().toLowerCase()==='receita piloto'){
+              pilotoIdx=ci; headerRowIdx=ri;
+            }
+            // Industrial: '3 lares' OR last numbered recipe col
+            if(vs==='3 lares'){industrialIdx=ci;}
+            if(/^receita \d+$/.test(vs)){industrialIdx=ci;}
+          }
+          if(headerRowIdx>=0) break;
+        }
+        if(headerRowIdx<0){return;}
+        var nameIdxP=pilotoIdx>0?pilotoIdx-1:0;
+
+        // --- Extract ingredients ---
+
+
+        var ingPiloto=[], ingIndustrial=[];
+        var ingPiloto=[], ingIndustrial=[];
+        var SKIPP=/^(total|n\.?|procedimento|custo|embalagem|peso |fabricante|enfarinhar|vers)/i;
+        var pQQ=function(v){if(v==null)return 0;return parseFloat(String(v).replace(',','.'))||0;};
+        for(var ri2=headerRowIdx+1;ri2<rows.length;ri2++){
+          var row2=rows[ri2];
+          if(!row2)continue;
+          var nome='';for(var ni=nameIdxP;ni>=0&&ni>nameIdxP-2;ni--){var nv=row2[ni];if(nv!=null&&String(nv).trim().length>1&&isNaN(String(nv).replace(',','.').trim())){nome=String(nv).trim();break;}}
+          if(!nome||nome.length<2)continue;
+          if(SKIP.test(nome))continue;
+          if(/^\d/.test(nome))continue; // skip rows starting with number
+
+          var qP=pilotoIdx>=0&&row2[pilotoIdx]!=null?parseFloat(row2[pilotoIdx])||0:0;
+          var qI=industrialIdx>=0&&row2[industrialIdx]!=null?parseFloat(row2[industrialIdx])||0:0;
+          if(qP<=0&&qI<=0)continue;
+
+          // Add to ingredient base
+          var exists=base.find(function(b){return b.nome.toLowerCase()===nome.toLowerCase();});
+          if(!exists){
+            base.push({id:'ing'+Date.now()+ingNovos,nome:nome,unit:'kg',preco:0,criado:Date.now()});
+            ingNovos++;
+          }
+          if(qP>0) ingPiloto.push({nome:nome,qty:qP,unit:'kg',lote:'',fotoLote:''});
+          if(qI>0) ingIndustrial.push({nome:nome,qty:qI,unit:'kg',lote:'',fotoLote:''});
+        }
+
+        if(ingPiloto.length===0&&ingIndustrial.length===0)return;
+
+        // --- Create one I&D project per sheet ---
+        var recPiloto=ingPiloto.length>0?[{
+          id:'rec'+Date.now()+projetosCreados,
+          nome:nomeReceita,v:1,
+          data:new Date().toLocaleDateString('pt-PT'),
+          ingredientes:ingPiloto,
+          procedimento:'',notas:'Importado de Excel',criado:Date.now()
+        }]:[];
+
+        var recInd=ingIndustrial.length>0?[{
+          id:'reci'+Date.now()+projetosCreados,
+          nome:nomeReceita+' \u2014 3 Lares',v:1,
+          data:new Date().toLocaleDateString('pt-PT'),
+          ingredientes:ingIndustrial,
+          procedimento:'',notas:'3 Lares \u2014 Industrial',
+          fechado:false,criado:Date.now()
+        }]:[];
+
+        ID_PROJ_NOW.push({
+          id:'idp'+Date.now()+projetosCreados,
+          nome:sn, // sheet name = project name
+          criado:Date.now(),fechado:false,
+          receitas:recPiloto,
+          receitasInd:recInd,
+          uid:CUR?CUR.id:null,
+          editadoPor:CUR?CUR.nome:'',
+          importadoDe:file.name
+        });
+        projetosCreados++;
+      });
+
+      sv('ac_ing_base',base);
+      sv('ac_id_proj',ID_PROJ_NOW);
+      logAudit('I\u0026D','Importou Excel',projetosCreados+' projetos, '+ingNovos+' ingredientes novos');
+
+      alert('\u2705 Importado!\n'+projetosCreados+' projeto(s) criado(s)\n'+ingNovos+' ingrediente(s) novos na base\n\nO nome de cada projeto \xe9 igual ao nome da folha.\nPodes renomear depois.');
+
+      ID_PROJ=ID_PROJ_NOW;
+      renderIDProj();
+
+    }catch(err){alert('Erro ao importar: '+err.message+'\n'+err.stack);console.error(err);}
+    input.value='';
+  };
+  reader.readAsArrayBuffer(file);
+}
+
+
+// ═══════════════════════════════════════════
+// IMPORTAR EXCEL PARA FORMULÁRIO DE RECEITA
+// ═══════════════════════════════════════════
+var _importWb=null;
+var _importColMode='piloto';
+function idSetImportMode(m){_importColMode=m;}
+var _importIngPrev=[];
+
+function idImportExcelParsed(input){
+  var file=input.files[0];if(!file)return;
+  var reader=new FileReader();
+  reader.onload=function(e){
+    try{
+      var data=new Uint8Array(e.target.result);
+      _importWb=XLSX.read(data,{type:'array'});
+      idImportMostrarFolhas();
+    }catch(err){alert('Erro ao ler ficheiro: '+err.message);}
+    input.value='';
+  };
+  reader.readAsArrayBuffer(file);
+}
+
+function idImportMostrarFolhas(){
+  var h='<div class="sechdr"><div class="shl">Folha</div><div class="sht">Qual queres importar?</div></div>';
+  var count=0;
+  _importWb.SheetNames.forEach(function(name){
+    if(name.trim()==='\u20ac\u20ac'||name.trim()==='')return;
+    h+='<button class="btn bgh" onclick="idImportSelFolha(\''+name.replace(/\\/g,'\\\\').replace(/'/g,"\\'")+'\')" style="margin-bottom:8px;">';
+    h+='<span class="bic">\ud83d\udcc4</span><span class="btx"><div class="bt">'+name+'</div></span><span class="barr">\u203a</span></button>';
+    count++;
+  });
+  if(count===0){alert('Nenhuma folha com receita encontrada.');return;}
+  document.getElementById('modal-import-body').innerHTML=h;
+  document.getElementById('modal-import-excel').style.display='block';
+  window.scrollTo(0,0);
+}
+
+function idImportSelFolha(sheetName){
+  var ws=_importWb.Sheets[sheetName];
+  if(!ws){alert('Folha não encontrada.');return;}
+  var rows=XLSX.utils.sheet_to_json(ws,{header:1,defval:null});
+
+  // Find header row and columns
+  var pilotoIdx=-1,industrialIdx=-1,headerRowIdx=-1,nameIdx=-1;
+  for(var ri=0;ri<Math.min(rows.length,20);ri++){
+    var row=rows[ri];if(!row)continue;
+    for(var ci=0;ci<row.length;ci++){
+      var v=row[ci];if(!v)continue;
+      var vs=String(v).trim().toLowerCase();
+      if(vs==='receita piloto'){pilotoIdx=ci;headerRowIdx=ri;}
+      if(vs==='3 lares'){industrialIdx=ci;}
+      if(/^receita \d+$/.test(vs)){industrialIdx=ci;}
+    }
+    if(headerRowIdx>=0) break;
+  }
+  nameIdx=pilotoIdx>0?pilotoIdx-1:0;
+
+  var colIdx=_importColMode==='industrial'?industrialIdx:pilotoIdx;
+  if(colIdx<0){alert(_importColMode==='industrial'?'Coluna industrial nao encontrada (precisa de "3 Lares" ou "Receita N").':'Coluna "Receita Piloto" nao encontrada.');return;}
+
+  var SKIPx=/^(total|n\.?|procedimento|custo|embalagem|peso |fabricante|enfarinhar|vers)/i;
+  var pQx=function(v){if(v==null)return 0;return parseFloat(String(v).replace(',','.'))||0;};
+  var ings=[];
+  for(var ri2=headerRowIdx+1;ri2<rows.length;ri2++){
+    var row2=rows[ri2];if(!row2)continue;
+    var nome='';for(var ni=nameIdx;ni>=0&&ni>nameIdx-2;ni--){var nv=row2[ni];if(nv!=null&&String(nv).trim().length>1&&isNaN(String(nv).replace(',','.').trim())){nome=String(nv).trim();break;}}
+    if(!nome||nome.length<2)continue;
+    if(SKIPx.test(nome)||/^\d/.test(nome))continue;
+    var qty=pQx(row2[colIdx]);
+    if(qty<=0)continue;
+    ings.push({nome:nome,qty:qty,unit:'kg'});
+  }
+
+  if(ings.length===0){
+    alert('Nenhum ingrediente encontrado.\nDiagnostico: cabecalho linha '+(headerRowIdx+1)+', nomes col '+(nameIdx+1)+', qtd col '+(colIdx+1));
+    return;
+  }
+
+  _importIngPrev=ings;
+
+
+
+
+  _importIngPrev=ings;
+
+  // Show editable preview
+  var modoLabel=_importColMode==='industrial'?'\ud83c\udfed Industrial (3 Lares)':'\ud83e\uddea Piloto';
+  var h='<div class="sechdr"><div class="shl">'+modoLabel+'</div><div class="sht">Verifica e edita as quantidades</div></div>';
+  h+='<div class="al alok" style="margin-bottom:12px;"><span class="aic">\u2139\ufe0f</span><div>'+ings.length+' ingredientes encontrados em <strong>'+sheetName+'</strong>. Edita se necessário e confirma.</div></div>';
+
+  ings.forEach(function(ig,i){
+    h+='<div style="display:flex;align-items:center;gap:8px;margin-bottom:8px;background:var(--ci);padding:10px 12px;border-radius:10px;">';
+    h+='<span style="flex:1;font-size:13px;font-weight:600;">'+ig.nome+'</span>';
+    h+='<input type="number" id="imp-qty-'+i+'" value="'+ig.qty+'" step="0.001" style="width:80px;text-align:right;font-size:13px;background:var(--bg);border:1.5px solid var(--ci);border-radius:8px;padding:4px 6px;"/>';
+    h+='<span style="font-size:12px;color:var(--ts);width:20px;">kg</span>';
+    h+='</div>';
+  });
+
+  h+='<button class="btn bpu" onclick="idConfirmarImportReceita()" style="margin-bottom:8px;">\u2705 Confirmar e importar</button>';
+  h+='<button class="btn bgh" onclick="idImportMostrarFolhas()" style="margin-bottom:8px;">\u2190 Escolher outra folha</button>';
+
+  document.getElementById('modal-import-body').innerHTML=h;
+  window.scrollTo(0,0);
+}
+
+function idConfirmarImportReceita(){
+  var ings=_importIngPrev.map(function(ig,i){
+    var qtyEl=document.getElementById('imp-qty-'+i);
+    var qty=qtyEl?parseFloat(qtyEl.value)||0:ig.qty;
+    return {nome:ig.nome,qty:qty,unit:'kg',lote:'',fotoLote:''};
+  }).filter(function(ig){return ig.qty>0;});
+
+  // Add to ingredient base
+  var base=ls('ac_ing_base')||[];
+  var novos=0;
+  ings.forEach(function(ig){
+    var ex=base.find(function(b){return b.nome.toLowerCase()===ig.nome.toLowerCase();});
+    if(!ex){base.push({id:'ing'+Date.now()+novos,nome:ig.nome,unit:'kg',preco:0,criado:Date.now()});novos++;}
+  });
+  if(novos>0)sv('ac_ing_base',base);
+
+  // Populate recipe form
+  var list=document.getElementById('idr-ing-list');
+  if(!list){idFecharImportModal();return;}
+  list.innerHTML='';
+  ings.forEach(function(ig,i){
+    var div=document.createElement('div');
+    div.innerHTML=idIngRow(i,ig.nome,ig.qty,'kg','','');
+    list.appendChild(div.firstChild);
+  });
+
+  idFecharImportModal();
+}
+
+function idToggleHistorico(btn,rid){
+  var d=document.getElementById('hist-'+rid);
+  if(!d)return;
+  var open=d.style.display!=='none';
+  d.style.display=open?'none':'block';
+  btn.textContent=open?btn.textContent.replace('▲','📖'):btn.textContent.replace('📖','▲');
+}
+function idFecharImportModal(){
+  var m=document.getElementById('modal-import-excel');
+  if(m)m.style.display='none';
+  _importWb=null;_importIngPrev=[];
+}
+
+// ═══════════════════════════════════════════
+// VERSÕES — ESCOLHA AO EDITAR
+// ═══════════════════════════════════════════
+function idEscolherVersao(pid,rid){
+  var isInd=_idRecMode==='industrial';
+  ID_PROJ=ls('ac_id_proj')||[];
+  var p=ID_PROJ.find(function(x){return x.id===pid;});if(!p)return;
+  var recs=isInd?(p.receitasInd||[]):(p.receitas||[]);
+  var r=recs.find(function(x){return x.id===rid;});if(!r)return;
+  var v=r.versao||1;
+
+  // Show choice card at top of form
+  var existing=document.getElementById('versao-escolha');
+  if(existing)existing.remove();
+
+  var div=document.createElement('div');
+  div.id='versao-escolha';
+  div.style.cssText='position:sticky;top:0;z-index:200;background:var(--bg);padding:10px 0 6px;';
+  div.innerHTML=
+    '<div class="card" style="border-color:#c4b5fd;margin-bottom:0;">'+
+    '<div class="ct" style="color:var(--pu);">\ud83d\udcbe Como guardar?</div>'+
+    '<button class="btn bpu" onclick="idGuardarEdicao(\''+pid+'\',\''+rid+'\',true)" style="margin-bottom:8px;">'+
+    '<span class="bic">\ud83c\udd95</span><span class="btx"><div class="bt">Nova vers\u00e3o v'+(v+1)+'</div><div class="bss">Guarda v'+v+' no hist\u00f3rico e cria v'+(v+1)+'</div></span></button>'+
+    '<button class="btn bs" onclick="idGuardarEdicao(\''+pid+'\',\''+rid+'\',false)">'+
+    '<span class="bic">\u270f\ufe0f</span><span class="btx"><div class="bt">Atualizar v'+v+'</div><div class="bss">Sobrescreve a vers\u00e3o atual (guarda no hist\u00f3rico)</div></span></button>'+
+    '</div>';
+
+  var body=document.getElementById('idr-body');
+  if(body)body.insertBefore(div,body.firstChild);
+  window.scrollTo(0,0);
+}
+
+// ═══════════════════════════════════════════
+// BOOT
+// ═══════════════════════════════════════════
+// URL fixo — não precisa de configuração por dispositivo
+_sheetsUrl='https://script.google.com/macros/s/AKfycbyf-MtIfRvbw4UrcE1mIQcJelGVGG87imlkEsNLnqY6nJHDGZLpXxqbW-tVQIN0zbuV/exec';
+localStorage.setItem('ac_sheets_url',JSON.stringify(_sheetsUrl));
+
+function _showSheetsBanner(){
+  var b=document.getElementById('sheets-login-banner');
+  if(b)b.style.display='block';
+}
+
+function _bootApp(){
+  USERS=ls('ac_u')||DEF_USERS;
+  renderLoginUsers();
+  startClock();
+  var todayKey='ac_seq_'+julianDay();
+  if(!ls(todayKey))_todaySeq=0;
+  // hide loading
+  var ld=document.getElementById('boot-loading');
+  if(ld)ld.style.display='none';
+}
+
+if(_sheetsUrl){
+  // show loading screen
+  var ld=document.getElementById('boot-loading');
+  if(ld)ld.style.display='flex';
+  // fetch from sheets first, then boot
+  _pullFromSheets(function(ok){
+    _bootApp();
+  });
+  // safety timeout — boot anyway after 6s if sheets is slow
+  setTimeout(function(){
+    var ld2=document.getElementById('boot-loading');
+    if(ld2&&ld2.style.display!=='none'){_bootApp();}
+  },6000);
+} else {
+  _bootApp();
+  // Show banner on login screen if Sheets not configured
+  setTimeout(_showSheetsBanner, 500);
+}
+// Reset daily sequence if new day
+var todayKey='ac_seq_'+julianDay();
+if(!ls(todayKey))_todaySeq=0;
+</script>
+<!-- EXPORT SCREEN -->
+<div class="scr" id="s-export">
+  <div class="hdr"><div><div class="ht">📤 Exportar & Importar</div></div></div>
+  <div class="body">
+    <div class="sechdr"><div class="shl">Exportar</div><div class="sht">Excel · Imprimir</div></div>
+    <div class="card" style="margin-bottom:10px;">
+      <div class="ct">🌾 Ingredientes</div>
+      <div style="display:flex;gap:8px;">
+        <button class="btn bg2 bsm" style="flex:1;" onclick="exportExcel('ingredientes')">📥 Excel</button>
+        <button class="btn bgh bsm" style="flex:1;" onclick="printExport('ingredientes')">🖨️ Imprimir</button>
+      </div>
+    </div>
+    <div class="card" style="margin-bottom:10px;">
+      <div class="ct">🔬 Projetos I&D</div>
+      <div style="display:flex;gap:8px;">
+        <button class="btn bg2 bsm" style="flex:1;" onclick="exportExcel('id')">📥 Excel</button>
+        <button class="btn bgh bsm" style="flex:1;" onclick="printExport('id')">🖨️ Imprimir</button>
+      </div>
+    </div>
+    <div class="sechdr" style="margin-top:4px;"><div class="shl">Importar</div><div class="sht">Excel</div></div>
+    <div class="card" style="margin-bottom:16px;">
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <label for="imp-ing-inp" class="btn bbl bsm" style="cursor:pointer;">📂 Importar Ingredientes (.xlsx)</label>
+        <input type="file" id="imp-ing-inp" accept=".xlsx,.xls" style="display:none;" onchange="importIngredientesExcel(this)"/>
+        <label for="imp-rec-inp" class="btn bpu bsm" style="cursor:pointer;">📂 Importar Receitas (.xlsx)</label>
+        <input type="file" id="imp-rec-inp" accept=".xlsx,.xls" style="display:none;" onchange="importReceitasExcel(this)"/>
+      </div>
+    </div>
+    <button class="btn-back" onclick="goTo('s-id-proj')">← Voltar</button>
+  </div>
+</div>
+
+<!-- IMPORT EXCEL MODAL -->
+<div id="modal-import-excel" style="display:none;position:fixed;inset:0;z-index:9500;background:var(--bg);overflow-y:auto;">
+  <div class="hdr"><div><div class="ht">📥 Importar Excel</div></div>
+    <button onclick="idFecharImportModal()" style="background:rgba(255,255,255,.2);border:none;border-radius:20px;color:white;padding:6px 14px;font-size:13px;cursor:pointer;">✕ Fechar</button>
+  </div>
+  <div class="body" id="modal-import-body" style="padding-top:12px;"></div>
+</div>
+
+<!-- BOOT LOADING SCREEN -->
+<div id="boot-loading" style="display:none;position:fixed;inset:0;z-index:9999;background:var(--bg);flex-direction:column;align-items:center;justify-content:center;gap:16px;">
+  <div style="font-size:48px;">☁️</div>
+  <div style="font-size:16px;font-weight:700;color:var(--tp);">A carregar dados...</div>
+  <div style="font-size:13px;color:var(--ts);opacity:.7;">A sincronizar com Google Sheets</div>
+  <div style="width:48px;height:4px;background:var(--bd);border-radius:4px;overflow:hidden;margin-top:8px;">
+    <div style="height:100%;background:var(--az);border-radius:4px;animation:loadbar 1.5s ease-in-out infinite;"></div>
+  </div>
+</div>
+<style>
+@keyframes loadbar{0%{width:0%;margin-left:0}50%{width:100%;margin-left:0}100%{width:0%;margin-left:100%}}
+</style>
+
+</body>
+</html>
